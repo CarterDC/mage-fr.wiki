@@ -74,4 +74,21 @@ removing a hook, by index, by function
 
 
 # Calling : When there's no hook to hold on to
-creating a call (dynamic calling ?)
+At some point, you might want to create your own calls, be it to enrich the API your module provides or just to facilitate your own coding.
+I'll leave you with a convenient snip of my own : 
+  ```javascript
+Hooks.once('ready', async function () {
+
+  //adds a Hooks.call on rollMode setting change
+  const onRollModeChange = function(newRollMode) {
+    ChatLog._setRollMode(newRollMode); //the original onChange function
+    Hooks.callAll('updateCoreRollMode', newRollMode);
+  };
+
+  //replace the original onChange function (_setRollMode) with our own that actually provides a Hooks call
+  const rollModeSetting = game.settings.settings.get('core.rollMode');
+  rollModeSetting.onChange = onRollModeChange;
+  game.settings.settings.get('core.rollMode', rollModeSetting);
+});
+  ```
+ 
