@@ -3,7 +3,8 @@ a guide on how to piggyback on Foundry's API
 
 The Foundry API provides it's own hooking system for us to take advantage of.<br/>
 Most of the time, it's used to piggyback on a variety of runtime events, ranging from a simple `'hoverToken'` (the mouse entering/exiting a token area) to any Document update sent to the database, through every rendering of any Application.<br/>
-But, like anything Foundry, it can be daunting at first, and there's definitely more than meets the eye.
+But, like anything Foundry, it can be daunting at first, and there's definitely more than meets the eye.<br/>
+If you don't care about the specifics, you can skip to the good part : [registering hooks](#listening--where-theres-a-hook-theres-a-way).
 
 # The Hooks class
 Although the Foundry API mentions a constructor to get new instances of the [Hooks](https://foundryvtt.com/api/Hooks.html) class, it's only used as a 'global constant', providing **a set of static methods** (and some private attributes), hence the use of a capital 'H' in the syntax `Hooks.once('init', ...` that most of us declared at some point.
