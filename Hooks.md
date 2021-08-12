@@ -33,7 +33,7 @@ Hooks can be registered either with `Hooks.on()` or `Hooks.once()`. In both case
 Logging the hook container shows all the registered hooks along with their array of callback functions. Since 'init' and 'ready' were already called (and registered for a one time only) they now display as empty arrays.
 
 ## .call or .callAll or more...
-Not all calls are equal, and it can impact the extent of what you can do when answering them.
+Not all calls are created equal, and it can impact the extent of what you can do when answering them.
 Hooks.callAll() will execute All the callback functions that were registered for that event, regardless of what they're actually doing. ie :<br/>
 ```javascript
 Hooks.on("init", async function () {
