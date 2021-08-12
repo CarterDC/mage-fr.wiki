@@ -20,7 +20,7 @@ Hooks.callAll(`update${doc.documentName}`, doc, change, options, userId);
 that will trigger for any document type, giving us a wide range of hookNames to deal with like 'updateActor', 'updateMacro', 'updateChatMessage'...<br/>
 At which point the Hooks class will check in it's _hooks array for a matching name and it's accompanying function.
  
-# Knowing what to hook
+# Knowing what to hook on to
 Knowing if a hook even exists and it's arguments could be painfull, but Foundry conveniently provides a Boolean that can be toggled for that : 
 ```javascript
 CONFIG.debug.hooks = true;
@@ -73,5 +73,5 @@ Hence the need for **proper hook disposal** :
 removing a hook, by index, by function
 
 
-# Calling : When there's no hook to grab to
+# Calling : When there's no hook to hold on to
 creating a call (dynamic calling ?)
