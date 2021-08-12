@@ -3,7 +3,7 @@ a guide on how to piggyback on Foundry's API
 
 The Foundry API provides it's own hooking system for us to take advantage of.<br/>
 Most of the time, it's used to piggyback on a variety of runtime events, ranging from a simple `'hoverToken'` (the mouse entering/exiting a token area) to any Document update sent to the database, through every rendering of any Application.<br/>
-But, like anything Foundry, it can be daunting at first, and there's definitely more than meets the eye. 
+But, like anything Foundry, it can be daunting at first, and there's definitely more than meets the eye.
 
 # The Hooks class
 Although the Foundry API mentions a constructor to get new instances of the [Hooks](https://foundryvtt.com/api/Hooks.html) class, it's only used as a 'global constant', providing **a set of static methods** (and some private attributes), hence the use of a capital 'H' in the syntax `Hooks.once('init', ...` that most of us declared at some point.
@@ -22,9 +22,16 @@ when anything is dragDropped onto the canvas ('this' being the canvas instance)
 Hooks.callAll(`update${doc.documentName}`, doc, change, options, userId);
 ``` 
 that will trigger for any document type, giving us a wide range of hookNames to deal with like 'updateActor', 'updateMacro', 'updateChatMessage'...<br/>
-At which point the Hooks class will check in it's _hooks list for a matching name and it's accompanying function.
+At which point the Hooks class will check if any hook has been registered with that name and, for each one, will execute it's accompanying function. If you did not register a specific hook all this does is just screaming into the void.
 
-Hooks.on & Hooks.once
+## once upon a hook :
+In order to receive the call, and piggyback on the triggering event, you must have registered a hook with a matching name and the callback function to be executed.
+Hooks can be registered either with `Hooks.on()` or `Hooks.once()`. In both cases the callback is stored in Hooks._hooks for later use, the former remaining callable until manually unregistered, and the later being removed with a `Hooks.off()` after it's first and only callback has been executed.<br/>
+![Hooks._hooks](https://drive.google.com/uc?export=view&id=1kbuBCf2z0hC-pxeIscxrkg_BV9qDg6kB)
+<br/>
+Logging the hook container shows all the registered hooks along with their callback function. Since 'init' and 'ready' were already called (and registered for a one time call) they now display as empty arrays.
+
+
 Difference between .call and .callAll + special case of .call with interruption
  
 # Knowing what to hook on to
@@ -70,12 +77,12 @@ We can see that, in accordance with [the example above](#the-hooks-class), we do
 </details>
 
 # Listening : Where there's a hook, there's a way
-declaring a hook : different syntaxes
+Registering a hook : different syntaxes
 on or once, args or no args
-where to declare a hook ?
+where to declare a hook ? (in another hook ?)
 ### ⚠ the issue with having multiple clients.
 
-The 'Hooks._hooks' object keeps a reference to every function instances you declared it with, thus preventing any [garbage collection](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management#references).<br/>
+The 'Hooks._hooks' object keeps a reference to every function instances you registered it with, thus preventing any [garbage collection](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management#references).<br/>
 ie : If you've declared a hook in an Application instance, **closing said application will not free up the memory** for there is still a reference to it somewhere in the Hooks._hooks (and the app instance will still respond to it's calls after being closed).<br/>
 Hence the need for **proper hook disposal** :  
 removing a hook, by index, by function
