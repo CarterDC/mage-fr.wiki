@@ -35,7 +35,7 @@ else
     console.log("HOOK LISTENING DISABLED.");
 ``` 
 
-<iframe src="https://drive.google.com/file/d/1FEDnrXtThbxhDVghh0NGyzGw9wsMyxWI/preview" width="640" height="480" allow="autoplay"></iframe>
+![debug hooks](https://drive.google.com/file/d/1FEDnrXtThbxhDVghh0NGyzGw9wsMyxWI/preview)
 
  
 <details>
