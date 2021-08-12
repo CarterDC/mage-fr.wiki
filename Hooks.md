@@ -34,10 +34,14 @@ if (CONFIG.debug.hooks)
 else
     console.log("HOOK LISTENING DISABLED.");
 ``` 
- 
+From there, it's pretty straight forward to just 'do an action' and see if any hook is called, how many arguments it has and their nature/content.
 ![debug hooks](https://drive.google.com/uc?export=view&id=1FEDnrXtThbxhDVghh0NGyzGw9wsMyxWI)
+We can see that, in accordance with what has been written earlier, we do indeed have 
+* a doc, here a ChatMessage instance,
+* an object containing what has changed (what was updated),
+* the options passed to the update call, and
+* an Id, that's in this case the user that triggered the update.
 
- 
 <details>
   <summary>todo : list of hooks as of 0.8.8</summary>
   
