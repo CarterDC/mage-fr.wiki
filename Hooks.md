@@ -34,8 +34,8 @@ if (CONFIG.debug.hooks)
 else
     console.log("HOOK LISTENING DISABLED.");
 ``` 
-
-![debug hooks](https://drive.google.com/file/d/1FEDnrXtThbxhDVghh0NGyzGw9wsMyxWI/preview)
+ 
+![debug hooks](https://drive.google.com/uc?export=view&id=1FEDnrXtThbxhDVghh0NGyzGw9wsMyxWI)
 
  
 <details>
