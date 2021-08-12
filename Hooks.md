@@ -44,7 +44,7 @@ else
 From there, it's pretty straight forward to just _'do an action'_ and see if any hook is called, how many arguments it has and their nature/content.<br/>
 ![debug hooks](https://drive.google.com/uc?export=view&id=1FEDnrXtThbxhDVghh0NGyzGw9wsMyxWI)
 <br/>
-We can see that, in accordance with [the example above](#The_Hooks_class), we do indeed have 
+We can see that, in accordance with [the example above](#the-hooks-class), we do indeed have 
 * a doc, here a ChatMessage instance,
 * an object containing what has changed (what was updated),
 * the options passed to the update call, and
