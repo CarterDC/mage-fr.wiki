@@ -66,7 +66,8 @@ on or once, args or no args
 ⚠ the issue with having multiple clients.
 
 The 'Hooks._hooks' object keeps a reference to every function instances you declared it with, thus preventing any [garbage collection](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management#references).<br/>
-ie : 
+ie : If you've declared a hook in an Application instance, closing said application will not free up the memory for there is still a reference to it somewhere in the Hooks._hooks (and the app instance will still respond to it's calls after being closed).<br/>
+Hence the need for **proper hook disposal** :  
 removing a hook, by index, by function
 
 
