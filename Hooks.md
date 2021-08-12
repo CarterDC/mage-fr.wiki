@@ -6,7 +6,7 @@ Most of the time, it's used to piggyback on a variety of runtime events, ranging
 But, like anything Foundry, it can be daunting at first, and there's definitely more than meets the eye. 
 
 # The Hooks class
-Although the Foundry API mentions a constructor to get new instances of the [Hooks](https://foundryvtt.com/api/Hooks.html) class, it's only used as a global constant, providing a set of static methods (and some private attributes), hence the use of a capital 'H' in the syntax `Hooks.once('init', ...` that most of us declared at some point.
+Although the Foundry API mentions a constructor to get new instances of the [Hooks](https://foundryvtt.com/api/Hooks.html) class, it's only used as a 'global constant', providing **a set of static methods** (and some private attributes), hence the use of a capital 'H' in the syntax `Hooks.once('init', ...` that most of us declared at some point.
 
 Some Foundry 'events' use a `Hooks.call()` or a `Hooks.callAll()`, with a hard-coded or dynamic hookName as well as a various number of arguments.<br/>
 ie :
@@ -26,7 +26,7 @@ Knowing if a hook even exists and it's arguments could be painfull, but Foundry 
 CONFIG.debug.hooks = true;
 ``` 
 This can be typed directly in the console or in your `Hooks.on('init', ...)`, for instance.<br/>
-An even more convenient way is having a 'script' macro to toggle it on/off (from @Eunomiac#8172, on the League's discord server) : 
+An even more convenient way is having a 'script' macro to toggle it on/off _(from @Eunomiac#8172, on the League's discord server)_ : 
 ```javascript
 CONFIG.debug.hooks = !CONFIG.debug.hooks;
 if (CONFIG.debug.hooks)
@@ -34,7 +34,7 @@ if (CONFIG.debug.hooks)
 else
     console.log("HOOK LISTENING DISABLED.");
 ``` 
-From there, it's pretty straight forward to just 'do an action' and see if any hook is called, how many arguments it has and their nature/content.<br/>
+From there, it's pretty straight forward to just _'do an action'_ and see if any hook is called, how many arguments it has and their nature/content.<br/>
 ![debug hooks](https://drive.google.com/uc?export=view&id=1FEDnrXtThbxhDVghh0NGyzGw9wsMyxWI)
 <br/>
 We can see that, in accordance with the example above (in the Hooks class), we do indeed have 
@@ -45,15 +45,17 @@ We can see that, in accordance with the example above (in the Hooks class), we d
 
 <details>
   <summary>todo : list of hooks as of 0.8.8</summary>
-  
+  <br/>
   Hooks.callAll():  
   ```javascript
   //blabla
   ```
+<br/>
   Hooks.call()
   ```javascript
   //blabla
   ```
+<br/>
   Hooks.call() with interruption  
   ```javascript
   //blabla
@@ -63,13 +65,13 @@ We can see that, in accordance with the example above (in the Hooks class), we d
 # Listening : Where there's a hook, there's a way
 declaring a hook : different syntaxes
 on or once, args or no args
-⚠ the issue with having multiple clients.
+### ⚠ the issue with having multiple clients.
 
 The 'Hooks._hooks' object keeps a reference to every function instances you declared it with, thus preventing any [garbage collection](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management#references).<br/>
-ie : If you've declared a hook in an Application instance, closing said application will not free up the memory for there is still a reference to it somewhere in the Hooks._hooks (and the app instance will still respond to it's calls after being closed).<br/>
+ie : If you've declared a hook in an Application instance, **closing said application will not free up the memory** for there is still a reference to it somewhere in the Hooks._hooks (and the app instance will still respond to it's calls after being closed).<br/>
 Hence the need for **proper hook disposal** :  
 removing a hook, by index, by function
 
 
-# Calling : When there's no hook
+# Calling : When there's no hook to grab to
 creating a call (dynamic calling ?)
