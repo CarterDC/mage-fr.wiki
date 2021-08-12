@@ -13,12 +13,19 @@ ie :
 ```javascript
 Hooks.callAll("ready");
 ``` 
-called at the beginning of the initialize sequence of a Game, or<br/>
+called at the beginning of the initialize sequence of a Game,<br/>
+```javascript
+Hooks.call("dropCanvasData", this, data);
+``` 
+when anything is dragDropped onto the canvas ('this' being the canvas instance) 
 ```javascript
 Hooks.callAll(`update${doc.documentName}`, doc, change, options, userId);
 ``` 
 that will trigger for any document type, giving us a wide range of hookNames to deal with like 'updateActor', 'updateMacro', 'updateChatMessage'...<br/>
-At which point the Hooks class will check in it's _hooks array for a matching name and it's accompanying function.
+At which point the Hooks class will check in it's _hooks list for a matching name and it's accompanying function.
+
+Hooks.on & Hooks.once
+Difference between .call and .callAll + special case of .call with interruption
  
 # Knowing what to hook on to
 Knowing if a hook even exists and it's arguments could be painfull, but Foundry conveniently provides a Boolean that can be toggled for that : 
@@ -65,6 +72,7 @@ We can see that, in accordance with the example above (in the Hooks class), we d
 # Listening : Where there's a hook, there's a way
 declaring a hook : different syntaxes
 on or once, args or no args
+where to declare a hook ?
 ### ⚠ the issue with having multiple clients.
 
 The 'Hooks._hooks' object keeps a reference to every function instances you declared it with, thus preventing any [garbage collection](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management#references).<br/>
