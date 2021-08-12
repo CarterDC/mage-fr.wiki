@@ -32,8 +32,24 @@ Hooks can be registered either with `Hooks.on()` or `Hooks.once()`. In both case
 <br/>
 Logging the hook container shows all the registered hooks along with their array of callback functions. Since 'init' and 'ready' were already called (and registered for a one time only) they now display as empty arrays.
 
-## .call or .callAll or more
-Difference between .call and .callAll + special case of .call with interruption
+## .call or .callAll or more...
+Not all calls are equal, and it can impact the extent of what you can do when answering them.
+Hooks.callAll() will execute All the callback functions that were registered for that event, regardless of what they're actually doing. ie :<br/>
+```javascript
+Hooks.on("init", async function () {
+//obviously triggered by a Hooks.callAll() that's gonna call every module/system that registered 'init', no matter what
+});
+``` 
+Hooks.call() will execute all the callback functions until the end of it's array or if any one of the callback returns false.
+In the later case, one usually returns false to signify that the hook has been dealt with and no further calls are needed.
+```javascript
+Hooks.on("renderCompendium", (compendiumApp, html, appData) => {
+
+});
+``` 
+But there's one last relevant case regarding Hooks.call(). Since the call waits for a returned boolean, in order to decide whether it's worth calling the rest of the callback stack, some Foundry events use that fact to allow the callback the power to decide if the calling event should proceed with it's natural conclusion.
+
+Unfortunately, you cannot know, without searching in foundry.js, if a call is interruptible or not (thus return false sometimes being meaningless).
 
 example of a .once and a .on with interruption, all in one.
 ```javascript
@@ -72,18 +88,18 @@ We can see that, in accordance with [the example above](#the-hooks-class), we do
 * an Id, that's in this case the user that triggered the update.
 
 <details>
-  <summary>todo : list of hooks as of 0.8.8</summary>
+  <summary>todo : list of hooks as of 0.8.8 ?</summary>
   <br/>
-  Hooks.callAll():  
+  Hooks.callAll() :
   ```javascript
   //blabla
-  ```
-<br/>
-  Hooks.call()
+  ``` 
+  <br/>
+  Hooks.call() :
   ```javascript
   //blabla
-  ```
-<br/>
+  ``` 
+  <br/>
   Hooks.call() with interruption  
   ```javascript
   //blabla
