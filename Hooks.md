@@ -25,8 +25,8 @@ Knowing if a hook even exists and it's argument could be painfull, but Foundry c
 ```javascript
 CONFIG.debug.hooks = true;
 ``` 
-that can be typed directly in the console or in your `Hooks.on('init', ...)` for instance.
-An even more convenient way is having a script macro (not mine, stole it from a discord server a while ago) : 
+This can be typed directly in the console or in your `Hooks.on('init', ...)`, for instance.<br/>
+An even more convenient way is having a script macro to toggle it on/off (from @Eunomiac#8172, on the League's discord server) : 
 ```javascript
 CONFIG.debug.hooks = !CONFIG.debug.hooks;
 if (CONFIG.debug.hooks)
@@ -56,7 +56,7 @@ else
 # Listening : Where there's a hook, there's a way
 declaring a hook : different syntaxes
 on, once (args no args)
-the trap of having multiple clients.
+⚠ the trap of having multiple clients.
 
 removing a hook, by index, by function
 
