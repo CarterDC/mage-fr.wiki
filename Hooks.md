@@ -34,9 +34,10 @@ if (CONFIG.debug.hooks)
 else
     console.log("HOOK LISTENING DISABLED.");
 ``` 
-From there, it's pretty straight forward to just 'do an action' and see if any hook is called, how many arguments it has and their nature/content.
+From there, it's pretty straight forward to just 'do an action' and see if any hook is called, how many arguments it has and their nature/content.<br/>
 ![debug hooks](https://drive.google.com/uc?export=view&id=1FEDnrXtThbxhDVghh0NGyzGw9wsMyxWI)
-We can see that, in accordance with what has been written earlier, we do indeed have 
+<br/>
+We can see that, in accordance with the example above (in the Hooks class), we do indeed have 
 * a doc, here a ChatMessage instance,
 * an object containing what has changed (what was updated),
 * the options passed to the update call, and
