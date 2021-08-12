@@ -62,9 +62,11 @@ We can see that, in accordance with the example above (in the Hooks class), we d
 
 # Listening : Where there's a hook, there's a way
 declaring a hook : different syntaxes
-on, once (args no args)
-⚠ the trap of having multiple clients.
+on or once, args or no args
+⚠ the issue with having multiple clients.
 
+The 'Hooks._hooks' object keeps a reference to every function instances you declared it with, thus preventing any [garbage collection](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management#references).<br/>
+ie : 
 removing a hook, by index, by function
 
 
