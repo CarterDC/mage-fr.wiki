@@ -11,7 +11,7 @@ Although the Foundry API mentions a constructor to get new instances of the [Hoo
 Some Foundry 'events' use a `Hooks.call()` or a `Hooks.callAll()`, with a hard-coded or dynamic hookName as well as a various number of arguments.<br/>
 ie :
 ```javascript
-Hooks.callAll("init");
+Hooks.callAll("ready");
 ``` 
 called at the beginning of the initialize sequence of a Game, or<br/>
 ```javascript
@@ -21,12 +21,12 @@ that will trigger for any document type, giving us a wide range of hookNames to 
 At which point the Hooks class will check in it's _hooks array for a matching name and it's accompanying function.
  
 # Knowing what to hook
-Knowing if a hook even exists and it's argument could be painfull, but Foundry conveniently provides a Boolean that can be toggled for that : 
+Knowing if a hook even exists and it's arguments could be painfull, but Foundry conveniently provides a Boolean that can be toggled for that : 
 ```javascript
 CONFIG.debug.hooks = true;
 ``` 
 This can be typed directly in the console or in your `Hooks.on('init', ...)`, for instance.<br/>
-An even more convenient way is having a script macro to toggle it on/off (from @Eunomiac#8172, on the League's discord server) : 
+An even more convenient way is having a 'script' macro to toggle it on/off (from @Eunomiac#8172, on the League's discord server) : 
 ```javascript
 CONFIG.debug.hooks = !CONFIG.debug.hooks;
 if (CONFIG.debug.hooks)
@@ -34,6 +34,8 @@ if (CONFIG.debug.hooks)
 else
     console.log("HOOK LISTENING DISABLED.");
 ``` 
+
+<iframe src="https://drive.google.com/file/d/1FEDnrXtThbxhDVghh0NGyzGw9wsMyxWI/preview" width="640" height="480" allow="autoplay"></iframe>
 
  
 <details>
