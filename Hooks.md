@@ -22,7 +22,23 @@ that will trigger for any document type, giving us a wide range of hookNames to 
  
 # Knowing what to hook
 debug hooks + macro
-list of hooks ? 
+ 
+<details>
+  <summary>todo : list of hooks as of 0.8.8</summary>
+  
+  Hooks.callAll():  
+  ```javascript
+  //blabla
+  ```
+  Hooks.call()
+  ```javascript
+  //blabla
+  ```
+  Hooks.call() with interruption  
+  ```javascript
+  //blabla
+  ```
+</details>
 
 # Listening : Where there's a hook, there's a way
 declaring a hook : different syntaxes
