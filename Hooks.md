@@ -34,6 +34,19 @@ Logging the hook container shows all the registered hooks along with their array
 
 ## .call or .callAll or more
 Difference between .call and .callAll + special case of .call with interruption
+
+example of a .once and a .on with interruption, all in one.
+```javascript
+  //if there's a canvas init, register a permanent protection against some types
+  Hooks.once('canvasInit', (canvas) => {
+    Hooks.on("dropCanvasData", (canvas, dropData) => {
+      if ( dropData.type === 'Actor') {
+        const actor = game.actors.get(dropData.id);
+        if ( actor.name === 'Xx_DarkSasuke69420_xX' ) { return false; }
+      }
+    });
+  });
+``` 
  
 # Where there's a hook, there's a way (Knowing what to hook on to)
 Knowing if a hook even exists and it's arguments could be painfull, but Foundry conveniently provides a Boolean that can be toggled for that : 
