@@ -26,7 +26,7 @@ Knowing if a hook even exists and it's arguments could be painfull, but Foundry 
 CONFIG.debug.hooks = true;
 ``` 
 This can be typed directly in the console or in your `Hooks.on('init', ...)`, for instance.<br/>
-An even more convenient way is having a 'script' macro to toggle it on/off _(from @Eunomiac#8172, on the League's discord server)_ : 
+An **even more convenient way** is having a 'script' macro to toggle it on/off _(from @Eunomiac#8172, on the League's discord server)_ : 
 ```javascript
 CONFIG.debug.hooks = !CONFIG.debug.hooks;
 if (CONFIG.debug.hooks)
