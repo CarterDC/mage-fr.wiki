@@ -10,7 +10,8 @@ Although the Foundry API mentions a constructor to get new instances of the [Hoo
 
 Some Foundry 'events' use a `Hooks.call()` or a `Hooks.callAll()`, with a hard-coded or dynamic hookName as well as a various number of arguments.<br/>
 ie : ```javascript
-Hooks.callAll("init");``` 
+Hooks.callAll("init");
+``` 
 called at the beginning of the initialize sequence of a Game, or<br/>
 ```javascript
 Hooks.callAll(`update${doc.documentName}`, doc, change, options, userId);
