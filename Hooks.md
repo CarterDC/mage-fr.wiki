@@ -4,7 +4,7 @@ a guide on how to piggyback on Foundry's API
 The Foundry API provides it's own hooking system for us to take advantage of.<br/>
 Most of the time, it's used to piggyback on a variety of runtime events, ranging from a simple `'hoverToken'` (the mouse entering/exiting a token area) to any Document update sent to the database, through every rendering of any Application.<br/>
 But, like anything Foundry, it can be daunting at first, and there's definitely more than meets the eye.<br/>
-If you don't care about the specifics, you can skip to the good part : [registering hooks](#listening--where-theres-a-hook-theres-a-way).
+If you don't care about the specifics, you can skip to the good part : [registering a hook](#listening--where-theres-a-hook-theres-a-way).
 
 # The Hooks class
 Although the Foundry API mentions a constructor to get new instances of the [Hooks](https://foundryvtt.com/api/Hooks.html) class, it's only used as a 'global constant', providing **a set of static methods** (and some private attributes), hence the use of a capital 'H' in the syntax `Hooks.once('init', ...` that most of us declared at some point.
@@ -35,7 +35,7 @@ Logging the hook container shows all the registered hooks along with their callb
 
 Difference between .call and .callAll + special case of .call with interruption
  
-# Knowing what to hook on to
+# Where there's a hook, there's a way (Knowing what to hook on to)
 Knowing if a hook even exists and it's arguments could be painfull, but Foundry conveniently provides a Boolean that can be toggled for that : 
 ```javascript
 CONFIG.debug.hooks = true;
@@ -77,22 +77,27 @@ We can see that, in accordance with [the example above](#the-hooks-class), we do
   ```
 </details>
 
-# Listening : Where there's a hook, there's a way
-Registering a hook : different syntaxes
+# Answering the call (how to register a hook) : 
+## Registering a hook
+ different syntaxes
 on or once, args or no args
-where to declare a hook ? (in another hook ?)
+### Where should I declare my hook ?
+ (in another hook ?)
 ### ⚠ the issue with having multiple clients.
 
-The 'Hooks._hooks' object keeps a reference to every function instances you registered it with, thus preventing any [garbage collection](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management#references).<br/>
+## Removing a hook
+Sometimes it can be usefull (and not only good practice) to unregister a hook.<br/>
+As a matter of fact, the 'Hooks._hooks' object keeps a reference to every function instances you registered it with, thus preventing any [garbage collection](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management#references).<br/>
 ie : If you've declared a hook in an Application instance, **closing said application will not free up the memory** for there is still a reference to it somewhere in the Hooks._hooks (and the app instance will still respond to it's calls after being closed).<br/>
 Hence the need for **proper hook disposal** :  
-removing a hook, by index, by function
+### removing by index
 
+### removing by function
 
 # Calling : When there's no hook to hold on to
-At some point, you might want to create your own calls, be it to enrich the API your module provides or just to facilitate your own coding.<br/>
-I'll leave you with a convenient snip of my own : 
-  ```javascript
+At some point, you might want to create your own calls, be it to enrich the API your module provides or just to facilitate your own coding implementation.<br/>
+As and exemple, I'll leave you with a convenient snip of my own : 
+```javascript
 Hooks.once('ready', async function () {
 
     //adds a Hooks.call on rollMode setting change
@@ -106,5 +111,4 @@ Hooks.once('ready', async function () {
     rollModeSetting.onChange = onRollModeChange;
     game.settings.settings.get('core.rollMode', rollModeSetting);
 });
-  ```
- 
+```
