@@ -30,7 +30,7 @@ In order to receive the call, and piggyback on the triggering event, you must ha
 Hooks can be registered either with `Hooks.on()` or `Hooks.once()`. In both cases the callback is stored in Hooks._hooks for later use, the former remaining callable until manually unregistered, and the later being removed with a `Hooks.off()` after it's first and only callback has been executed.<br/>
 ![Hooks._hooks](https://drive.google.com/uc?export=view&id=1kbuBCf2z0hC-pxeIscxrkg_BV9qDg6kB)
 <br/>
-Logging the hook container shows all the registered hooks along with their callback function. Since 'init' and 'ready' were already called (and registered for a one time call) they now display as empty arrays.
+Logging the hook container shows all the registered hooks along with their array of callback functions. Since 'init' and 'ready' were already called (and registered for a one time only) they now display as empty arrays.
 
 ## .call or .callAll or more
 Difference between .call and .callAll + special case of .call with interruption
