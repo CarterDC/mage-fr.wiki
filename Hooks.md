@@ -4,7 +4,7 @@ a guide on how to piggyback on Foundry's API
 The Foundry API provides it's own hooking system for us to take advantage of.<br/>
 Most of the time, it's used to piggyback on a variety of runtime events, ranging from a simple `'hoverToken'` (the mouse entering/exiting a token area) to any Document update sent to the database, through every rendering of any Application.<br/>
 But, like anything Foundry, it can be daunting at first, and there's definitely more than meets the eye.<br/>
-If you don't care about the specifics, you can skip to the good part : [registering a hook](#listening--where-theres-a-hook-theres-a-way).
+If you don't care about the specifics, you can skip to the good part : [registering a hook](#answering-the-call--how-to-register-and-unregister-a-hook-).
 
 # The Hooks class
 Although the Foundry API mentions a constructor to get new instances of the [Hooks](https://foundryvtt.com/api/Hooks.html) class, it's only used as a 'global constant', providing **a set of static methods** (and some private attributes), hence the use of a capital 'H' in the syntax `Hooks.once('init', ...` that most of us declared at some point.
@@ -25,14 +25,14 @@ Hooks.callAll(`update${doc.documentName}`, doc, change, options, userId);
 that will trigger for any document type, giving us a wide range of hookNames to deal with like 'updateActor', 'updateMacro', 'updateChatMessage'...<br/>
 At which point the Hooks class will check if any hook has been registered with that name and, for each one, will execute it's accompanying function. If you did not register a specific hook all this does is just screaming into the void.
 
-## once upon a hook :
+## .on or .once :
 In order to receive the call, and piggyback on the triggering event, you must have registered a hook with a matching name and the callback function to be executed.
 Hooks can be registered either with `Hooks.on()` or `Hooks.once()`. In both cases the callback is stored in Hooks._hooks for later use, the former remaining callable until manually unregistered, and the later being removed with a `Hooks.off()` after it's first and only callback has been executed.<br/>
 ![Hooks._hooks](https://drive.google.com/uc?export=view&id=1kbuBCf2z0hC-pxeIscxrkg_BV9qDg6kB)
 <br/>
 Logging the hook container shows all the registered hooks along with their callback function. Since 'init' and 'ready' were already called (and registered for a one time call) they now display as empty arrays.
 
-
+## .call or .callAll or more
 Difference between .call and .callAll + special case of .call with interruption
  
 # Where there's a hook, there's a way (Knowing what to hook on to)
