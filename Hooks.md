@@ -9,7 +9,8 @@ But, like anything Foundry, it can be daunting at first, and there's definitely 
 Although the Foundry API mentions a constructor to get new instances of the [Hooks](https://foundryvtt.com/api/Hooks.html) class, it's only used as a global constant, providing a set for static methods (and some private attributes), hence the use of a capital 'H' in the syntax `Hooks.once('init', ...` that most of us declared at some point.
 
 Some Foundry 'events' use a `Hooks.call()` or a `Hooks.callAll()`, with a hard-coded or dynamic hookName as well as a various number of arguments.<br/>
-ie : `Hooks.callAll("init");` called at the beginning of the initialize sequence of a Game, or<br/>
+ie : ```javascript
+Hooks.callAll("init");``` called at the beginning of the initialize sequence of a Game, or<br/>
 `Hooks.callAll(`update${doc.documentName}`, doc, change, options, userId);` that will trigger for any document type, giving us a wide range of hookNames to deal with like 'updateActor', 'updateMacro', 'updateChatMessage'...
  
  
