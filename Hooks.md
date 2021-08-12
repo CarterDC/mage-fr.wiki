@@ -77,7 +77,7 @@ We can see that, in accordance with [the example above](#the-hooks-class), we do
   ```
 </details>
 
-# Answering the call (how to register a hook) : 
+# Answering the call : how to register (and unregister) a hook : 
 ## Registering a hook
  different syntaxes
 on or once, args or no args
