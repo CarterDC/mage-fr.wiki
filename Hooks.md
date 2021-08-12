@@ -6,7 +6,7 @@ Most of the time, it's used to piggyback on a variety of runtime events, ranging
 But, like anything Foundry, it can be daunting at first, and there's definitely more than meets the eye. 
 
 # The Hooks class
-Although the Foundry API mentions a constructor to get new instances of the [Hooks](https://foundryvtt.com/api/Hooks.html) class, it's only used as a global constant, providing a set for static methods (and some private attributes), hence the use of a capital 'H' in the syntax `Hooks.once('init', ...` that most of us declared at some point.
+Although the Foundry API mentions a constructor to get new instances of the [Hooks](https://foundryvtt.com/api/Hooks.html) class, it's only used as a global constant, providing a set of static methods (and some private attributes), hence the use of a capital 'H' in the syntax `Hooks.once('init', ...` that most of us declared at some point.
 
 Some Foundry 'events' use a `Hooks.call()` or a `Hooks.callAll()`, with a hard-coded or dynamic hookName as well as a various number of arguments.<br/>
 ie :
@@ -17,11 +17,24 @@ called at the beginning of the initialize sequence of a Game, or<br/>
 ```javascript
 Hooks.callAll(`update${doc.documentName}`, doc, change, options, userId);
 ``` 
-that will trigger for any document type, giving us a wide range of hookNames to deal with like 'updateActor', 'updateMacro', 'updateChatMessage'...
- 
+that will trigger for any document type, giving us a wide range of hookNames to deal with like 'updateActor', 'updateMacro', 'updateChatMessage'...<br/>
+At which point the Hooks class will check in it's _hooks array for a matching name and it's accompanying function.
  
 # Knowing what to hook
-debug hooks + macro
+Knowing if a hook even exists and it's argument could be painfull, but Foundry conveniently provides a Boolean that can be toggled for that : 
+```javascript
+CONFIG.debug.hooks = true;
+``` 
+that can be typed directly in the console or in your `Hooks.on('init', ...)` for instance.
+An even more convenient way is having a script macro (not mine, stole it from a discord server a while ago) : 
+```javascript
+CONFIG.debug.hooks = !CONFIG.debug.hooks;
+if (CONFIG.debug.hooks)
+    console.log("NOW LISTENING TO ALL HOOK CALLS!");
+else
+    console.log("HOOK LISTENING DISABLED.");
+``` 
+
  
 <details>
   <summary>todo : list of hooks as of 0.8.8</summary>
@@ -43,6 +56,7 @@ debug hooks + macro
 # Listening : Where there's a hook, there's a way
 declaring a hook : different syntaxes
 on, once (args no args)
+the trap of having multiple clients.
 
 removing a hook, by index, by function
 
