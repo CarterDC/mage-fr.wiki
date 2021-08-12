@@ -16,7 +16,7 @@ Hooks.callAll("init");
 Hooks.callAll(`update${doc.documentName}`, doc, change, options, userId);
 ``` that will trigger for any document type, giving us a wide range of hookNames to deal with like 'updateActor', 'updateMacro', 'updateChatMessage'...
  
-
+ 
 # Knowing what to hook
 debug hooks + macro
 list of hooks ? 
