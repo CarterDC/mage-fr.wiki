@@ -213,7 +213,9 @@ Sometimes it can be usefull (and not only good practice) to unregister a hook.<b
 ie : If you've declared a hook in an Application instance, **closing said application will not free up the memory** for there is still a reference to it somewhere in the Hooks._hooks (and the app instance will still respond to it's calls after being closed).<br/>
 Hence the need for **proper hook disposal** :  
 ### removing by index
-TODO : examples (keeping the index somewhere)<br/>
+It's as easy as `Hooks.off('updateActor', myHookIndex);` but it obviously requires having stored the hookIndex on registration.<br/>
+One could imagine storing pairs of {hookName, hookIndex} in order to later unregister multiple hooks in a row.<br/>
+
 ### removing by function
 TODO : examples (pitfalls of the .bind(this), using arrow functions)<br/>
 
