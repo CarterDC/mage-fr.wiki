@@ -87,104 +87,106 @@ We can see that, in accordance with [the example above](#the-hooks-class), we do
 * the options passed to the update call, and
 * an Id, that's in this case the user that triggered the update.
 
+###raw list of hooks as of 0.8.8
 <details>
-  <summary>###raw list of hooks as of 0.8.8</summary>
+  <summary>click me</summary>
 
 Hooks.callAll() 
 ```javascript
-Hooks.callAll("updateWorldTime", worldTime, dt);
-Hooks.callAll("init");
-Hooks.callAll('setup');
-Hooks.callAll("ready");
-Hooks.callAll("pauseGame", this.data.paused);
-Hooks.callAll(`create${type}`, doc, options, userId);
-Hooks.callAll(`update${doc.documentName}`, doc, change, options, userId);
-Hooks.callAll(`delete${doc.documentName}`, doc, options, userId);
-Hooks.callAll("updateCompendium", this, documents, options, userId);
-Hooks.callAll(`preCreate${embeddedName}`, doc, d, options, user.id);
-Hooks.callAll(`preUpdate${embeddedName}`, doc, d, options, user.id);
-Hooks.callAll(`preDelete${embeddedName}`, doc, options, user.id);
-Hooks.callAll("preUpdateActor", this.actor, data, options, user.id);
-Hooks.callAll(`create${embeddedName}`, doc, options, userId);
-Hooks.callAll(`update${embeddedName}`, doc, d, options, userId);
-Hooks.callAll(`delete${embeddedName}`, doc, options, userId);
-Hooks.callAll("updateActor", this.actor, data, options, userId);
-Hooks.callAll('canvasInit', this);
-Hooks.callAll("canvasPan", this, constrained);
-Hooks.callAll("canvasPan", this, {x: stage.pivot.x, y: stage.pivot.y, scale: stage.scale.x});
-Hooks.callAll("control"+this.constructor.embeddedName, this, this._controlled);
-Hooks.callAll("control"+this.constructor.embeddedName, this, this._controlled);
-Hooks.callAll("hover"+this.constructor.embeddedName, this, this._hover);
-Hooks.callAll("hover"+this.constructor.embeddedName, this, this._hover);
-Hooks.callAll("collapseSidebar", this, this._collapsed);
-Hooks.callAll("collapseSidebar", this, this._collapsed);
-Hooks.callAll("changeSidebarTab", app);
-Hooks.callAll(`getSceneControlButtons`, controls);
-Hooks.callAll("collapseSceneNavigation", this, this._collapsed);
-Hooks.callAll("collapseSceneNavigation", this, this._collapsed);
-Hooks.callAll("initializePointSourceShaders", this, this.animation.type);
-Hooks.callAll("targetToken", this.user, token, targeted);
-Hooks.callAll("lightingRefresh", this);
-Hooks.callAll("sightRefresh", this);
-Hooks.callAll("rtcSettingsChanged", this, changed);
-Hooks.callAll(`${key}Changed`, volume);
+Hooks.callAll("updateWorldTime", worldTime, dt)
+Hooks.callAll("init")
+Hooks.callAll('setup')
+Hooks.callAll("ready")
+Hooks.callAll("pauseGame", this.data.paused)
+Hooks.callAll(`create${type}`, doc, options, userId)
+Hooks.callAll(`update${doc.documentName}`, doc, change, options, userId)
+Hooks.callAll(`delete${doc.documentName}`, doc, options, userId)
+Hooks.callAll("updateCompendium", this, documents, options, userId)
+Hooks.callAll(`preCreate${embeddedName}`, doc, d, options, user.id)
+Hooks.callAll(`preUpdate${embeddedName}`, doc, d, options, user.id)
+Hooks.callAll(`preDelete${embeddedName}`, doc, options, user.id)
+Hooks.callAll("preUpdateActor", this.actor, data, options, user.id)
+Hooks.callAll(`create${embeddedName}`, doc, options, userId)
+Hooks.callAll(`update${embeddedName}`, doc, d, options, userId)
+Hooks.callAll(`delete${embeddedName}`, doc, options, userId)
+Hooks.callAll("updateActor", this.actor, data, options, userId)
+Hooks.callAll('canvasInit', this)
+Hooks.callAll("canvasPan", this, constrained)
+Hooks.callAll("canvasPan", this, {x: stage.pivot.x, y: stage.pivot.y, scale: stage.scale.x})
+Hooks.callAll("control"+this.constructor.embeddedName, this, this._controlled)
+Hooks.callAll("control"+this.constructor.embeddedName, this, this._controlled)
+Hooks.callAll("hover"+this.constructor.embeddedName, this, this._hover)
+Hooks.callAll("hover"+this.constructor.embeddedName, this, this._hover)
+Hooks.callAll("collapseSidebar", this, this._collapsed)
+Hooks.callAll("collapseSidebar", this, this._collapsed)
+Hooks.callAll("changeSidebarTab", app)
+Hooks.callAll(`getSceneControlButtons`, controls)
+Hooks.callAll("collapseSceneNavigation", this, this._collapsed)
+Hooks.callAll("collapseSceneNavigation", this, this._collapsed)
+Hooks.callAll("initializePointSourceShaders", this, this.animation.type)
+Hooks.callAll("targetToken", this.user, token, targeted)
+Hooks.callAll("lightingRefresh", this)
+Hooks.callAll("sightRefresh", this)
+Hooks.callAll("rtcSettingsChanged", this, changed)
+Hooks.callAll(`${key}Changed`, volume)
 ```
 
 Hooks.call() :
 ```javascript
-Hooks.call(`render${cls.name}`, this, html, data);
-Hooks.call(`get${cls.name}HeaderButtons`, this, buttons);
-Hooks.call(`close${cls.name}`, this, el);
-Hooks.call("applyActiveEffect", actor, change);
-Hooks.call("renderChatMessage", this, html, messageData);
-Hooks.call("canvasReady", this);
-Hooks.call(`paste${cls.name}`, this._copy, toCreate);
-Hooks.call(`get${cls.name}FolderContext`, html, folderOptions);
-Hooks.call(`get${cls.name}EntryContext`, html, entryOptions);
-Hooks.call("getSceneNavigationContext", html, contextOptions);
-Hooks.call(`getUserContextOptions`, html, contextOptions);
-Hooks.call(`get${cls.name}EntryContext`, html, entryOptions);
-Hooks.call(`paste${cls.name}`, this._copy, toCreate);
+Hooks.call(`render${cls.name}`, this, html, data)
+Hooks.call(`get${cls.name}HeaderButtons`, this, buttons)
+Hooks.call(`close${cls.name}`, this, el)
+Hooks.call("applyActiveEffect", actor, change)
+Hooks.call("renderChatMessage", this, html, messageData)
+Hooks.call("canvasReady", this)
+Hooks.call(`paste${cls.name}`, this._copy, toCreate)
+Hooks.call(`get${cls.name}FolderContext`, html, folderOptions)
+Hooks.call(`get${cls.name}EntryContext`, html, entryOptions)
+Hooks.call("getSceneNavigationContext", html, contextOptions)
+Hooks.call(`getUserContextOptions`, html, contextOptions)
+Hooks.call(`get${cls.name}EntryContext`, html, entryOptions)
+Hooks.call(`paste${cls.name}`, this._copy, toCreate)
 ``` 
 
 Hooks.call() with interruption  
 ```javascript
-Hooks.call(`preCreate${type}`, doc, createData, options, user.id);
-Hooks.call(`preUpdate${doc.documentName}`, doc, update, options, user.id);
-Hooks.call(`preDelete${doc.documentName}`, doc, options, user.id);
-Hooks.call("modifyTokenAttribute", {attribute, value, isDelta, isBar}, updates);
-Hooks.call("dropCanvasData", this, data);
-Hooks.call("dropActorSheetData", actor, this, data);
-Hooks.call("dropRollTableSheetData", this.document, this, data);
-Hooks.call("chatBubble", token, html, message, {emote});
+Hooks.call(`preCreate${type}`, doc, createData, options, user.id)
+Hooks.call(`preUpdate${doc.documentName}`, doc, update, options, user.id)
+Hooks.call(`preDelete${doc.documentName}`, doc, options, user.id)
+Hooks.call("modifyTokenAttribute", {attribute, value, isDelta, isBar}, updates)
+Hooks.call("dropCanvasData", this, data)
+Hooks.call("dropActorSheetData", actor, this, data)
+Hooks.call("dropRollTableSheetData", this.document, this, data)
+Hooks.call("chatBubble", token, html, message, {emote})
 Hooks.call("hotbarDrop", this, data, slot)
 Hooks.call("chatMessage", this, message, chatData)
-Hooks.call(`get${cls.name}EntryContext`, html, entryOptions);
-Hooks.call(`get${cls.name}EntryContext`, html, entryOptions);
-Hooks.call(`get${cls.name}SoundContext`, html, entryOptions);
+Hooks.call(`get${cls.name}EntryContext`, html, entryOptions)
+Hooks.call(`get${cls.name}EntryContext`, html, entryOptions)
+Hooks.call(`get${cls.name}SoundContext`, html, entryOptions)
 ```
 </details>
 
 # Answering the call : how to register (and unregister) a hook : 
 ## Registering a hook
- different syntaxes
-on or once, args or no args
+ TODO : different syntaxes examples (on or once, args or no args, function or arrow..., inline or deported, .bind(this))<br/>
 ### Where should I declare my hook ?
- (in another hook ?)
+ TODO : example of positionnings (issue with some hooks in the ready hook ?)<br/>
 ### ⚠ the issue with having multiple clients.
+TODO : warning about hooks being triggered all over the place, example of oldschool 'actorCreate'<br/>
 
 ## Removing a hook
 Sometimes it can be usefull (and not only good practice) to unregister a hook.<br/>
-As a matter of fact, the 'Hooks._hooks' object keeps a reference to every function instances you registered it with, thus preventing any [garbage collection](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management#references).<br/>
+⚠ As a matter of fact, the 'Hooks._hooks' object keeps a reference to every function instances you registered it with, thus preventing any [garbage collection](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management#references).<br/>
 ie : If you've declared a hook in an Application instance, **closing said application will not free up the memory** for there is still a reference to it somewhere in the Hooks._hooks (and the app instance will still respond to it's calls after being closed).<br/>
 Hence the need for **proper hook disposal** :  
 ### removing by index
-
+TODO : examples (keeping the index somewhere)<br/>
 ### removing by function
+TODO : examples (pitfalls of the .bind(this), using arrow functions)<br/>
 
 # Calling : When there's no hook to hold on to
 At some point, you might want to create your own calls, be it to enrich the API your module provides or just to facilitate your own coding implementation.<br/>
-As and example, I'll leave you with a convenient snip of my own that adds a callAll() when the user changes it's rollMode using the dropDown list from the chatLog side panel : 
+As and example, I'll leave you with a convenient snippet of my own that adds a callAll() when the user changes it's rollMode using the dropDown list from the chatLog side panel : 
 ```javascript
 Hooks.once('ready', async function () {
 
