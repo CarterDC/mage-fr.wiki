@@ -25,14 +25,14 @@ Hooks.callAll(`update${doc.documentName}`, doc, change, options, userId);
 that will trigger for any document type, giving us a wide range of hookNames to deal with like 'updateActor', 'updateMacro', 'updateChatMessage'...<br/>
 At which point the Hooks class will check if any hook has been registered with that name and, for each one, will execute it's accompanying function. If you did not register a specific hook all this does is just screaming into the void.
 
-## .on or .once :
+### .on or .once :
 In order to receive the call, and piggyback on the triggering event, you must have registered a hook with a matching name and the callback function to be executed.
 Hooks can be registered either with `Hooks.on()` or `Hooks.once()`. In both cases the callback is stored in Hooks._hooks for later use, the former remaining callable until manually unregistered, and the later being removed with a `Hooks.off()` after it's first and only callback has been executed.<br/>
 ![Hooks._hooks](https://drive.google.com/uc?export=view&id=1kbuBCf2z0hC-pxeIscxrkg_BV9qDg6kB)
 <br/>
 Logging the hook container shows all the registered hooks along with their array of callback functions. Since 'init' and 'ready' were already called (and registered for a one time only) they now display as empty arrays.
 
-## .call or .callAll or more...
+### .call or .callAll or more...
 Not all calls are created equal, and it can impact the extent of what you can do when answering them.
 Hooks.callAll() will execute All the callback functions that were registered for that event, regardless of what they're actually doing. ie :<br/>
 ```javascript
@@ -88,7 +88,7 @@ We can see that, in accordance with [the example above](#the-hooks-class), we do
 * an Id, that's in this case the user that triggered the update.
 
 <details>
-  <summary>raw list of hooks as of 0.8.8</summary>
+  <summary>###raw list of hooks as of 0.8.8</summary>
 
 Hooks.callAll() 
 ```javascript
