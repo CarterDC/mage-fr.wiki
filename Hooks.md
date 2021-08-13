@@ -218,8 +218,47 @@ One could imagine storing pairs of {hookName, hookIndex} in order to later unreg
 
 ### removing by function
 This way might seem easier (and cleaner, codewise), but in some instances, it can prove challenging. Basic syntax, using previous example would be `Hooks.off('updateActor', this.onUpdateActor);`.<br/>
-TODO : examples (pitfalls of the .bind(this), using arrow functions)<br/>
+But, remember how we declared said hook [earlier](#registering-a-hook) using a bind(this) ? Well this is going to make things harder.<br/>
+In this instance, `Hooks.off('updateActor', this.onUpdateActor);` will fail to remove the hook, as well as `Hooks.off('updateActor', this.onUpdateActor.bind(this));`.<br/>
+A solution to this, courtesy of @Calego is to declare the callback as an arrow function like so :<br/>
+```javascript
+  onUpdateActor = (actor, data, options, userId) => {
+    if ( actor.id !== this.diceThrow.actor.id ) { return ; }
+    //...
+  }
+```
+Using the arrow declaration implies a 'this' being in a broader context than just the function itself, in that case, our class instance. This allows for a cleaner declaration : 
+```javascript
+ export default class DiceDialogue extends Application {
+  
+  /** @override */
+  constructor(diceThrow, options) {
+    super(options);
+    //register a hook on updateActor in order to refresh the diceThrow with updated actor values.
+    Hooks.on('updateActor', this.onUpdateActor); //no binding required !
+    Hooks.on('updateCoreRollMode', this.onUpdateCoreRollMode);
+    Hooks.on('systemSettingChanged', this.onSystemSettingChanged);
+  }
 
+  //our actual arrow declaration
+  onUpdateActor = (actor, data, options, userId) => {
+    if ( actor.id !== this.diceThrow.actor.id ) { return ; }
+    //...
+  }
+
+  //easy clean up
+  async close(options={}) {
+    //do some cleaning
+    Hooks.off('updateActor', this.onUpdateActor);
+    Hooks.off('updateCoreRollMode', this.onUpdateCoreRollMode);
+    Hooks.off('systemSettingChanged', this.onSystemSettingChanged);
+    this.diceThrow = null;
+    
+    return super.close(options);
+  }
+}
+```
+<br/>
 # Calling : When there's no hook to hold on to
 At some point, you might want to create your own calls, be it to enrich the API your module provides or just to facilitate your own coding implementation.<br/>
 As and example, I'll leave you with a convenient snippet of my own that adds a callAll() when the user changes it's rollMode using the dropDown list from the chatLog side panel : 
