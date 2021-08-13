@@ -166,7 +166,7 @@ Hooks.call(`get${cls.name}SoundContext`, html, entryOptions)
 
 # Answering the call : how to register (and unregister) a hook : 
 ## Registering a hook
- TODO : different syntaxes examples (on or once, args or no args, function or arrow..., inline or deported, .bind(this))<br/>
+It's JavaScript, so there are many ways to implement your hook register. ie inline, inline with an arrow function, by reference, with or without arguments, with a bind(this)...<br/>
 ```javascript
 //classic inline callback function
 Hooks.once('init', async function () {
@@ -174,8 +174,8 @@ Hooks.once('init', async function () {
 }
 ``` 
 ```javascript
-//callback with selected arguments 
-//if the args are not declared prior to the function reference, createMacro would get 'bar' and 'dropedData' as arguments
+//callback with selected arguments, if the args are not declared prior to the function reference,
+//createMacro would get 'bar' and 'dropedData' as arguments
 Hooks.on('hotbarDrop', (bar, dropedData, slot) => createMacro(dropedData, slot));
 ```
 
