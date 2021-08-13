@@ -194,8 +194,9 @@ onUpdateActor(actor, data, options, userId) {
 
 ### Where should I declare my hook ?
 Most general purpose hooks would usually be in your main module (though I would advise for some restraint on the inline declarations, but that's besides the point), and more specific ones in the instances that need them.<br/>
-However some events are dependent on other (ie a dragDrop on the canvas will only happen after the canvas own init as in [the example above]()) 
- TODO : example of positioning (issue with some hooks in the ready hook ?)<br/>
+However some events are dependent on other (ie a dragDrop on the canvas will only happen after the canvas own init as in [the example above](#on-or-once-)), hence often declaring a Hooks.on inside the callback for another hook.<br/>
+Weirdly enough, I once thought I could declare `Hooks.on('renderChatLog', chat.addChatListeners);` inside the 'ready' hook. Well tuns out it doesn't work and has to be declared on the same level as said 'ready' hook.<br/>
+
 ### ⚠ the issue with having multiple clients.
 TODO : warning about hooks being triggered all over the place, example of oldschool 'actorCreate'<br/>
 
