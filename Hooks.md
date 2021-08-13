@@ -28,6 +28,7 @@ At which point the Hooks class will check if any hook has been registered with t
 ### .on or .once :
 In order to receive the call, and piggyback on the triggering event, you must have registered a hook with a matching name and the callback function to be executed.
 Hooks can be registered either with `Hooks.on()` or `Hooks.once()`. In both cases the callback is stored in Hooks._hooks for later use, the former remaining callable until manually unregistered, and the later being removed with a `Hooks.off()` after it's first and only callback has been executed.<br/>
+ⓘ It is worth noting that the hook registering function **returns the index of the newly created hook**, that can be used as an argument for the unregistering process.<br/>
 ![Hooks._hooks](https://drive.google.com/uc?export=view&id=1kbuBCf2z0hC-pxeIscxrkg_BV9qDg6kB)
 <br/>
 Logging the hook container shows all the registered hooks along with their array of callback functions. Since 'init' and 'ready' were already called (and registered for a one time only) they now display as empty arrays.
@@ -178,9 +179,14 @@ Hooks.once('init', async function () {
 //createMacro would get 'bar' and 'dropedData' as arguments
 Hooks.on('hotbarDrop', (bar, dropedData, slot) => createMacro(dropedData, slot));
 ```
+```javascript
+//callback with no arguments, theses can be declared in the function definition (they will be in the original call order)
+//also, keeping a reference to the hook index for later unregister
+const myHookId = Hooks.on('updateActor', this.onUpdateActor);
+```
 
 ### Where should I declare my hook ?
- TODO : example of positionnings (issue with some hooks in the ready hook ?)<br/>
+ TODO : example of positioning (issue with some hooks in the ready hook ?)<br/>
 ### ⚠ the issue with having multiple clients.
 TODO : warning about hooks being triggered all over the place, example of oldschool 'actorCreate'<br/>
 
