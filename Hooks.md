@@ -167,6 +167,18 @@ Hooks.call(`get${cls.name}SoundContext`, html, entryOptions)
 # Answering the call : how to register (and unregister) a hook : 
 ## Registering a hook
  TODO : different syntaxes examples (on or once, args or no args, function or arrow..., inline or deported, .bind(this))<br/>
+```javascript
+//classic inline callback function
+Hooks.once('init', async function () {
+  console.log('M20E | Initialisation du système');
+}
+``` 
+```javascript
+//callback with selected arguments 
+//if the args are not declared prior to the function reference, createMacro would get 'bar' and 'dropedData' as arguments
+Hooks.on('hotbarDrop', (bar, dropedData, slot) => createMacro(dropedData, slot));
+```
+
 ### Where should I declare my hook ?
  TODO : example of positionnings (issue with some hooks in the ready hook ?)<br/>
 ### ⚠ the issue with having multiple clients.
