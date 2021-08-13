@@ -87,7 +87,7 @@ We can see that, in accordance with [the example above](#the-hooks-class), we do
 * the options passed to the update call, and
 * an Id, that's in this case the user that triggered the update.
 
-###raw list of hooks as of 0.8.8
+### Raw list of hooks as of 0.8.8
 <details>
   <summary>click me</summary>
 
