@@ -47,13 +47,10 @@ Hooks.on("renderCompendium", (compendiumApp, html, appData) => {
 
 });
 ``` 
-But there's one last relevant case regarding Hooks.call(). Since the call waits for a returned boolean, in order to decide whether it's worth calling the rest of the callback stack, some Foundry events use that fact to allow the callback the power to decide if the calling event should proceed with it's natural conclusion.
-
-Unfortunately, you cannot know, without searching in foundry.js, if a call is interruptible or not (thus return false sometimes being meaningless).
-
-example of a .once and a .on with interruption, all in one.
+But there's one last relevant case regarding Hooks.call(). Since the call waits for a returned boolean, in order to decide whether it's worth calling the rest of the callback stack, some Foundry events use that fact to allow the callback the power to decide if the calling event should proceed with it's natural conclusion.<br/>
+ie : returning false when answering a Hooks.call("dropCanvasData") will prevent the placeableObject to be created on the canvas.
 ```javascript
-  //if there's a canvas init, register a permanent protection against some types
+  //if there's a canvas init, register a permanent protection against some 'types'
   Hooks.once('canvasInit', (canvas) => {
     Hooks.on("dropCanvasData", (canvas, dropData) => {
       if ( dropData.type === 'Actor') {
@@ -63,7 +60,8 @@ example of a .once and a .on with interruption, all in one.
     });
   });
 ``` 
- 
+Unfortunately, you cannot know, without searching in foundry.js, if a call is interruptible or not (thus return false sometimes being meaningless).
+
 # Where there's a hook, there's a way (Knowing what to hook on to)
 Knowing if a hook even exists and it's arguments could be painfull, but Foundry conveniently provides a Boolean that can be toggled for that : 
 ```javascript
