@@ -181,8 +181,13 @@ Hooks.on('hotbarDrop', (bar, dropedData, slot) => createMacro(dropedData, slot))
 ```
 ```javascript
 //callback with no arguments, theses can be declared in the function definition (they will be in the original call order)
+//since the function in this case is dependent on the instance of the class it's declared in, we use a bind(this)
 //also, keeping a reference to the hook index for later unregister
-const myHookId = Hooks.on('updateActor', this.onUpdateActor);
+const myHookId = Hooks.on('updateActor', this.onUpdateActor.bind(this));
+
+//function declaration in the same context would usually declare all the arguments (at least in the right order) :
+onUpdateActor(actor, data, options, userId) {
+}
 ```
 
 ### Where should I declare my hook ?
