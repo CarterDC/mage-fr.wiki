@@ -217,6 +217,7 @@ It's as easy as `Hooks.off('updateActor', myHookIndex);` but it obviously requir
 One could imagine storing pairs of {hookName, hookIndex} in order to later unregister multiple hooks in a row.<br/>
 
 ### removing by function
+This way might seem easier (and cleaner, codewise), but in some instances, it can prove challenging. Basic syntax, using previous example would be `Hooks.off('updateActor', this.onUpdateActor);`.<br/>
 TODO : examples (pitfalls of the .bind(this), using arrow functions)<br/>
 
 # Calling : When there's no hook to hold on to
