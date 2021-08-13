@@ -90,20 +90,79 @@ We can see that, in accordance with [the example above](#the-hooks-class), we do
 <details>
   <summary>todo : list of hooks as of 0.8.8 ?</summary>
   <br/>
-  Hooks.callAll() :
-  ```javascript
-  //blabla
-  ``` 
-  <br/>
-  Hooks.call() :
-  ```javascript
-  //blabla
-  ``` 
-  <br/>
-  Hooks.call() with interruption  
-  ```javascript
-  //blabla
-  ```
+Hooks.callAll() :
+```javascript
+Hooks.callAll("updateWorldTime", worldTime, dt);
+Hooks.callAll("init");
+Hooks.callAll('setup');
+Hooks.callAll("ready");
+Hooks.callAll("pauseGame", this.data.paused);
+Hooks.callAll(`create${type}`, doc, options, userId);
+Hooks.callAll(`update${doc.documentName}`, doc, change, options, userId);
+Hooks.callAll(`delete${doc.documentName}`, doc, options, userId);
+Hooks.callAll("updateCompendium", this, documents, options, userId);
+Hooks.callAll(`preCreate${embeddedName}`, doc, d, options, user.id);
+Hooks.callAll(`preUpdate${embeddedName}`, doc, d, options, user.id);
+Hooks.callAll(`preDelete${embeddedName}`, doc, options, user.id);
+Hooks.callAll("preUpdateActor", this.actor, data, options, user.id);
+Hooks.callAll(`create${embeddedName}`, doc, options, userId);
+Hooks.callAll(`update${embeddedName}`, doc, d, options, userId);
+Hooks.callAll(`delete${embeddedName}`, doc, options, userId);
+Hooks.callAll("updateActor", this.actor, data, options, userId);
+Hooks.callAll('canvasInit', this);
+Hooks.callAll("canvasPan", this, constrained);
+Hooks.callAll("canvasPan", this, {x: stage.pivot.x, y: stage.pivot.y, scale: stage.scale.x});
+Hooks.callAll("control"+this.constructor.embeddedName, this, this._controlled);
+Hooks.callAll("control"+this.constructor.embeddedName, this, this._controlled);
+Hooks.callAll("hover"+this.constructor.embeddedName, this, this._hover);
+Hooks.callAll("hover"+this.constructor.embeddedName, this, this._hover);
+Hooks.callAll("collapseSidebar", this, this._collapsed);
+Hooks.callAll("collapseSidebar", this, this._collapsed);
+Hooks.callAll("changeSidebarTab", app);
+Hooks.callAll(`getSceneControlButtons`, controls);
+Hooks.callAll("collapseSceneNavigation", this, this._collapsed);
+Hooks.callAll("collapseSceneNavigation", this, this._collapsed);
+Hooks.callAll("initializePointSourceShaders", this, this.animation.type);
+Hooks.callAll("targetToken", this.user, token, targeted);
+Hooks.callAll("lightingRefresh", this);
+Hooks.callAll("sightRefresh", this);
+Hooks.callAll("rtcSettingsChanged", this, changed);
+Hooks.callAll(`${key}Changed`, volume);
+``` 
+<br/>
+Hooks.call() :
+```javascript
+Hooks.call(`render${cls.name}`, this, html, data);
+Hooks.call(`get${cls.name}HeaderButtons`, this, buttons);
+Hooks.call(`close${cls.name}`, this, el);
+Hooks.call("applyActiveEffect", actor, change);
+Hooks.call("renderChatMessage", this, html, messageData);
+Hooks.call("canvasReady", this);
+Hooks.call(`paste${cls.name}`, this._copy, toCreate);
+Hooks.call(`get${cls.name}FolderContext`, html, folderOptions);
+Hooks.call(`get${cls.name}EntryContext`, html, entryOptions);
+Hooks.call("getSceneNavigationContext", html, contextOptions);
+Hooks.call(`getUserContextOptions`, html, contextOptions);
+Hooks.call(`get${cls.name}EntryContext`, html, entryOptions);
+Hooks.call(`paste${cls.name}`, this._copy, toCreate);
+``` 
+<br/>
+Hooks.call() with interruption  
+```javascript
+Hooks.call(`preCreate${type}`, doc, createData, options, user.id);
+Hooks.call(`preUpdate${doc.documentName}`, doc, update, options, user.id);
+Hooks.call(`preDelete${doc.documentName}`, doc, options, user.id);
+Hooks.call("modifyTokenAttribute", {attribute, value, isDelta, isBar}, updates);
+Hooks.call("dropCanvasData", this, data);
+Hooks.call("dropActorSheetData", actor, this, data);
+Hooks.call("dropRollTableSheetData", this.document, this, data);
+Hooks.call("chatBubble", token, html, message, {emote});
+Hooks.call("hotbarDrop", this, data, slot)
+Hooks.call("chatMessage", this, message, chatData)
+Hooks.call(`get${cls.name}EntryContext`, html, entryOptions);
+Hooks.call(`get${cls.name}EntryContext`, html, entryOptions);
+Hooks.call(`get${cls.name}SoundContext`, html, entryOptions);
+```
 </details>
 
 # Answering the call : how to register (and unregister) a hook : 
