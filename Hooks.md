@@ -90,7 +90,7 @@ We can see that, in accordance with [the example above](#the-hooks-class), we do
 <details>
   <summary>todo : list of hooks as of 0.8.8 ?</summary>
   <br/>
-Hooks.callAll() :
+Hooks.callAll() 
 ```javascript
 Hooks.callAll("updateWorldTime", worldTime, dt);
 Hooks.callAll("init");
@@ -128,7 +128,7 @@ Hooks.callAll("lightingRefresh", this);
 Hooks.callAll("sightRefresh", this);
 Hooks.callAll("rtcSettingsChanged", this, changed);
 Hooks.callAll(`${key}Changed`, volume);
-``` 
+```
 <br/>
 Hooks.call() :
 ```javascript
