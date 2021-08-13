@@ -180,12 +180,12 @@ Hooks.once('init', async function () {
 Hooks.on('hotbarDrop', (bar, dropedData, slot) => createMacro(dropedData, slot));
 ```
 ```javascript
-//callback with no arguments, theses can be declared in the function definition (they will be in the original call order)
-//since the function in this case is dependent on the instance of the class it's declared in, we use a bind(this)
+//callback with no arguments declared, theses can be declared in the function definition
+//in that case we use a .bind(this) for the function (unless static) is specific to the instance it's in
 //also, keeping a reference to the hook index for later unregister
 const myHookId = Hooks.on('updateActor', this.onUpdateActor.bind(this));
 
-//function declaration in the same context would usually declare all the arguments (at least in the right order) :
+//function declaration (same context) the argument are declared in the same order as the original call
 onUpdateActor(actor, data, options, userId) {
 }
 ```
