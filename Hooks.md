@@ -2,8 +2,9 @@
 a guide on how to piggyback on Foundry's API
 
 The Foundry API provides it's own hooking system for us to take advantage of.<br/>
-Most of the time, it's used to piggyback on a variety of runtime events, ranging from a simple `'hoverToken'` (the mouse entering/exiting a token area) to any Document update sent to the database, through every rendering of any Application.<br/>
+Most of the time, it's used to piggyback on a variety of runtime events, ranging from a simple `'hoverToken'` (the mouse entering/exiting a token area) to **any Document update** sent to the database, through **every rendering of any Application**.<br/>
 But, like anything Foundry, it can be daunting at first, and there's definitely more than meets the eye.<br/>
+
 If you don't care about the specifics, you can skip to the good part : [registering a hook](#answering-the-call--how-to-register-and-unregister-a-hook-).
 
 # The Hooks class
@@ -45,7 +46,7 @@ Hooks.call() will execute all the callback functions until the end of it's array
 In the later case, one usually returns false to signify that the hook has been dealt with and no further calls are needed.
 ```javascript
 Hooks.on("renderCompendium", (compendiumApp, html, appData) => {
-
+//TODO : add real world, working example
 });
 ``` 
 But there's one last relevant case regarding Hooks.call(). Since the call waits for a returned boolean, in order to decide whether it's worth calling the rest of the callback stack, some Foundry events use that fact to allow the callback the power to decide if the calling event should proceed with it's natural conclusion.<br/>
@@ -77,7 +78,7 @@ if (CONFIG.debug.hooks)
 else
     console.log("HOOK LISTENING DISABLED.");
 ``` 
-From there, it's pretty straight forward to just _'do an action'_ and see if any hook is called, how many arguments it has and their nature/content.<br/>
+From there, it's pretty straight forward to just _'do an action in game'_ and see if any hook is called, how many arguments it has and their nature/content.<br/>
 ![debug hooks](https://drive.google.com/uc?export=view&id=1FEDnrXtThbxhDVghh0NGyzGw9wsMyxWI)
 <br/>
 We can see that, in accordance with [the example above](#the-hooks-class), we do indeed have 
@@ -187,10 +188,13 @@ const myHookId = Hooks.on('updateActor', this.onUpdateActor.bind(this));
 
 //function declaration (same context) the argument are declared in the same order as the original call
 onUpdateActor(actor, data, options, userId) {
+//do my things here
 }
 ```
 
 ### Where should I declare my hook ?
+Most general purpose hooks would usually be in your main module (though I would advise for some restraint on the inline declarations, but that's besides the point), and more specific ones in the instances that need them.<br/>
+However
  TODO : example of positioning (issue with some hooks in the ready hook ?)<br/>
 ### ⚠ the issue with having multiple clients.
 TODO : warning about hooks being triggered all over the place, example of oldschool 'actorCreate'<br/>
