@@ -184,7 +184,7 @@ Hence the need for **proper hook disposal** :
 
 # Calling : When there's no hook to hold on to
 At some point, you might want to create your own calls, be it to enrich the API your module provides or just to facilitate your own coding implementation.<br/>
-As and exemple, I'll leave you with a convenient snip of my own : 
+As and example, I'll leave you with a convenient snip of my own that adds a callAll() when the user changes it's rollMode using the dropDown list from the chatLog side panel : 
 ```javascript
 Hooks.once('ready', async function () {
 
