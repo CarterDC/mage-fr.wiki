@@ -88,8 +88,8 @@ We can see that, in accordance with [the example above](#the-hooks-class), we do
 * an Id, that's in this case the user that triggered the update.
 
 <details>
-  <summary>todo : list of hooks as of 0.8.8 ?</summary>
-  <br/>
+  <summary>raw list of hooks as of 0.8.8</summary>
+
 Hooks.callAll() 
 ```javascript
 Hooks.callAll("updateWorldTime", worldTime, dt);
@@ -129,7 +129,7 @@ Hooks.callAll("sightRefresh", this);
 Hooks.callAll("rtcSettingsChanged", this, changed);
 Hooks.callAll(`${key}Changed`, volume);
 ```
-<br/>
+
 Hooks.call() :
 ```javascript
 Hooks.call(`render${cls.name}`, this, html, data);
@@ -146,7 +146,7 @@ Hooks.call(`getUserContextOptions`, html, contextOptions);
 Hooks.call(`get${cls.name}EntryContext`, html, entryOptions);
 Hooks.call(`paste${cls.name}`, this._copy, toCreate);
 ``` 
-<br/>
+
 Hooks.call() with interruption  
 ```javascript
 Hooks.call(`preCreate${type}`, doc, createData, options, user.id);
