@@ -176,7 +176,7 @@ Hooks.once('init', async function () {
 }
 ``` 
 ```javascript
-//callback with selected arguments, if the args are not declared prior to the function reference,
+//callback with selected arguments. If the args were not declared prior to the function reference, then
 //createMacro would get 'bar' and 'dropedData' as arguments
 Hooks.on('hotbarDrop', (bar, dropedData, slot) => createMacro(dropedData, slot));
 ```
