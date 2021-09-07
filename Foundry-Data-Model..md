@@ -5,7 +5,7 @@ So rather than explaining the theory behind it, I'm gonna attempt to demonstrate
 
 # Everything is a documentData.
 
-template.json :
+Let's start with a very generic template.json, no gonna dive here into resources with {value, max} pairs, nor the fact that you'll want to avoid camelCase in your types for later localization :
 ```json
 {
   "Actor": {
@@ -21,5 +21,15 @@ template.json :
   }
 }
 ```
+At this point you could be pretty confident that your actor instances are gonna have a type, stats and a description. 
+Well no !
+Least not really. What we defined in the template.json, are actually actorData templates.
+Actors, like most documents, are just empty shells (with nice methods) that contain the real deal : the documentData !
+DocumentData, like ItemData, ActorData, MacroData, ChatMessageData... are classes that actually contain data. They're interesting bit that's stored in the database.
+```js
+console.log(typeof actor.data);
+// expected output: "ActorData"
+```
+
 
 getData()
