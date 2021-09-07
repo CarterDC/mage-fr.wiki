@@ -25,11 +25,19 @@ At this point you could be pretty confident that your actor instances are gonna 
 Well no !
 Least not really. What we defined in the template.json, are actually actorData templates.
 Actors, like most documents, are just empty shells (with nice methods) that contain the real deal : the documentData !
-DocumentData, like ItemData, ActorData, MacroData, ChatMessageData... are classes that actually contain data. They're interesting bit that's stored in the database.
+DocumentData, like ItemData, ActorData, MacroData, ChatMessageData... are classes that actually contain, well, the data. They're the interesting bit that's stored in the database.
 ```js
-console.log(typeof actor.data);
+console.log(actor.data.constructor.name);
 // expected output: "ActorData"
+
+console.log(Object.getPrototypeOf(actor.data));
+// expected output: "DocumentData {constructor: f, ..."
 ```
 
+Apparences can be misleading though, cuz `actor.type` does return our earlier defined type "character". But it's merely a getter defined in `class Actor` as ```js
+  get type() {
+    return this.data.type;
+  }
+```
 
 getData()
