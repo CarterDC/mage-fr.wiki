@@ -12,9 +12,9 @@ template.json :
     "types": ["character"],
     "character":{
       "stats":{
-        strength: 1,
-        dexterity: 1,
-        stamina: 1
+        "strength": 1,
+        "dexterity": 1,
+        "stamina": 1
       },
       "description": ""
     }
