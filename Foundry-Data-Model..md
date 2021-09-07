@@ -3,12 +3,12 @@
 
 Datas... Datas, everywhere.
 
-At some point in your development process, especially if you're designing a system, you're going to be confronted to Foundry's data model ; and though it makes a lot of sense once you figured it out, the first steps can be unintuitive, challenging and outright misleading at times.
+At some point in your development process, especially if you're designing a system, you're going to be confronted to Foundry's data model ; and though it makes a lot of sense once you figured it out, the first steps can be unintuitive, challenging and **outright misleading** at times.<br>
 So rather than explaining the theory behind it, I'm gonna attempt to demonstrate it through a classic system building approach.
 
 # Everything is a documentData.
 
-Let's start with a very generic template.json, no gonna dive here into resources with {value, max} pairs, nor the fact that you'll want to avoid camelCase in your types for later localization :
+Let's start with a very generic template.json :
 ```json
 {
   "Actor": {
@@ -24,8 +24,12 @@ Let's start with a very generic template.json, no gonna dive here into resources
   }
 }
 ```
-At this point you could be pretty confident that your actor instances are gonna have a type, stats and a description. 
-Well no !
+At this point you could be pretty confident that your actor instances are gonna have a type, stats and a description.<br>
+Well no !<br>
+As it turns out `actor.type` does return the correct value, but it's merely a 'getter' function pointing to `actor.data.type`.<br>
+But neither `actor.description` or `actor.data.description` actually exist.
+
+
 Least not really. What we defined in the template.json, are actually actorData templates.
 Actors, like most documents, are just empty shells (with nice methods) that contain the real deal : the documentData !
 DocumentData, like ItemData, ActorData, MacroData, ChatMessageData... are classes that actually contain, well, the data. They're the interesting bit that's stored in the database.
