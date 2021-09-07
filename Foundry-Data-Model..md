@@ -1,4 +1,37 @@
 
+What you define in the template.json is actually the data structure for your documentData. (cf class ActorData, ItemData etc...).
+actors and items don't contain much, just methods, some getters and a documentData instance in their 'data' property.
+`item.data` is an instance of ItemData, it's the class containing everything that's stored in the database.
+It contains a few basic properties like name, img, type, sort, permissions, effects etc... and a `data` property that's defined by your template.json according to the 'type' value you chose.
+Your own properties will therefore always be in **item.data.data.myProperty**, or rather : 
+```js
+//in the context of an itemSheet
+const itemData = this.item.data;
+const itemType = itemData.type;
+const myProperty = itemData.data.myProperty;
+```
+Of course you can still get your itemType with item.type, but that's merely a getter, and can be misleading in the beginning.
+BTW, the update method, even when called from a document, still takes as parameter an object whose property key is a path relative to the documentData.
+```js
+//in the context of an itemSheet
+await this.item.update({['data.myProperty']: newValue});
+await this.item.update({['img']: newImgPath});
+```
+
+Now, you're gonna want to display and update these properties using a documentSheet. When you implement your own extension of ItemSheet or ActorSheet, you're going to get the benefits of what they already implement without you having to work too hard for it.
+
+The default getData() function is what feeds your HTML (or handlebars) templates. You can override it in order to add your some new properties for convenience, but your entire document is already in there alongside some options.
+Without overriding the getData(), your template would look like this : 
+```html
+<input name="name" type="text" value="{{document.name}}" data-dtype="String"/>
+<input name="data.myProperty" type="text" value="{{document.data.data.myProperty}}" data-dtype="String"/> 
+```
+Since updates in foundry are always relative to the documentData, it's important at this point to note that **the 'name' attribute of your input elements must match a property path relative to the documentData** as well. 
+
+
+
+Lots of tutorials/posts will have a getData() that's built on a weird model that defines `sheetData.actor = actorData`. That was mostly done to ensure a quick compatibility with older Handlebar templates after 0.8.x came out. This leads to even more confusion with Foundry's data model, but if you're starting fresh you don't have to do that anyway.
+
 
 
 Datas... Datas, everywhere.
