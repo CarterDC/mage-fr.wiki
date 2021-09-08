@@ -1,9 +1,10 @@
-WIP !!!
-"Hey, I'm just starting a system for Foundry... ...for some reason my item's sheet doesn't update my item" or 
-"...for some reason my sheet keeps resetting to blank", etc...
-This has got to be the most common question on the discord servers (In the development channels, obviously).
+WIP !!!<br>
 
+"Hey, I'm just starting a system for Foundry... ...for some reason my item's sheet doesn't update my item"<br>
+or "...for some reason my sheet keeps resetting to blank", etc...<br>
+This has got to be the most common system-dev related question on the discord servers.<br>
 
+While the fix is usually quick, we rarely take the time to explain the whys and hows, and this might end up more misleading and arcane than it was beforehand.<br>
 
 What you define in the template.json is actually the data structure for your documentData. (cf class ActorData, ItemData etc...).
 actors and items don't contain much, just methods, some getters and a documentData instance in their 'data' property.
