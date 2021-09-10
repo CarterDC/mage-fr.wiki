@@ -6,12 +6,14 @@ This has got to be the most common system-dev related question on the discord se
 
 While the fix is usually quick, we rarely take the time to answer the "_for some reason_" part of that question. As a result Foundry's data model might ended up even more arcane for the newcomers than it was beforehand.<br>
 
-Quick answer : 
+# Quick answer : 
 Inside your HTML template, `{{log document}}` refers to your actual document, whether it is an instance of Actor, Item, ChatMessage, Macro, etc...<br>
 And specific extensions of the DocumentSheet add references for convenience, ie: ItemSheet#getData() defines the property "item" as an other  reference to the same Document instance.<br>
 BUT<br>
 `{{log data}}` refers to a processed value which is under no obligation to refer to what you might think it should refer to.
+As it turns out, if you did not override your getData(), `{{log data}}` should refer to a plain JS Object instance, populated from the properties of the PREPARED documentData (a bit like a deepClone, only smarter).
 
+ For all intents and purposes it's an inert copy of actorData, itemData, etc...
 
 
 What Handlebar receives from the getData() is not a reflection of your original document, it's data has been processed.
