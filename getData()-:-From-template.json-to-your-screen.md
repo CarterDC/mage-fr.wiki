@@ -7,7 +7,16 @@ This has got to be the most common system-dev related question on the discord se
 While the fix is usually quick, we rarely take the time to answer the "_for some reason_" part of that question. As a result Foundry's data model might ended up even more arcane for the newcomers than it was beforehand.<br>
 
 Quick answer : 
+What Handlebar receives from the getData() is not a reflection of your original document, it's data has been processed.
 
+If you didn't override your getData(), you should be able to get away with 
+```html
+<input type="text" name="name" value="{{document.name}}" data-dtype="String"/>
+<input type="text" name="data.myProperty" value="{{data.data.myProperty}}" data-dtype="String"/>
+{{!-- or even --}}
+<input type="text" name="data.myOtherProperty" value="{{document.data.data.myOtherProperty}}" data-dtype="Number"/> 
+```
+But you're not gonna be better off in the long run if you don't know why that is, and why it could also be even easier. 
 
 ```js
 //in the context of a DocumentSheet instance
