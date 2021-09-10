@@ -6,7 +6,35 @@ This has got to be the most common system-dev related question on the discord se
 
 While the fix is usually quick, we rarely take the time to answer the "_for some reason_" part of that question. As a result Foundry's data model might ended up even more arcane for the newcomers than it was beforehand.<br>
 
+Quick answer : 
 
+
+```js
+//in the context of a DocumentSheet instance
+/** @inheritdoc */
+getData(options) {
+  const data = this.document.data.toObject(false);
+  const isEditable = this.isEditable;
+  const templateData = {
+    cssClass: isEditable ? "editable" : "locked",
+    editable: isEditable,
+    document: this.document,
+    data: data,
+    limited: this.document.limited,
+    options: this.options,
+    owner: this.document.isOwner,
+    title: this.title
+  };
+
+  return templateData;
+}
+```
+The templateData returned by the default DocumentSheet#getData() defines 2 properties of interest in our context : 
+`templateData.document` contains an instance of our Document. This object is of instance 'Actor', 'Item', etc... and can give us an access to every function this class offers.
+`templateData.data` contains a plain JS Object instance, populated with all the properties of the PREPARED documentData. For all intents and purposes it's an inert copy of actorData, itemData, etc...
+
+On top of that, specific extensions of the Document class add their own properties or shorthands : 
+ItemSheet's getData defines a 'item' property as another reference to the document.
 
 What you define in the template.json is actually the data structure for your documentData. (cf class ActorData, ItemData etc...).
 actors and items don't contain much, just methods, some getters and a documentData instance in their 'data' property.
