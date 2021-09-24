@@ -4,14 +4,14 @@
 > The result is basically **what I want from a Mage system** from a Player's perspective as well as, nowadays, a GM's perspective too.<br>
 > Development started mid April 2021 with no prior knowledge of either Foundry VTT nor JavaScript/CSS/HTML ; and a very basic knowledge of the Mage first to third editions.<br>
 > Some old code/concepts still remain from that 'trial' period, some for the better some for the worst. In any case, if you're interested, this journey is chronicled (in french), with screenshots dating back april, on the [Mage-Fr discord server](https://discord.gg/3CC876Z2).<br>
-
+> 
 > At this point I just had tried 2 Mage/WOD related systems in order to run my online campaign and none of them were suited to my needs.<br>
 > From Vampire 5e, I learned how to display bullets (who knew `border-radius: 50%;` was a thing, right ?).<br>
 > From MTA, I kept the traits clicking approach to dice throwing.<br>
-> Watched some tutorials and read a lot of code from Foundry VTT and Dnd5e, and that's basically it.<br>
-
+> Watched some tutorials and read a lot of code from Foundry VTT, Dnd5e, W3Schools and MDN... and that's basically it.<br>
+> 
 > Two months later I had a working prototype with half made up rules mashed together from V1 to V3 (thx to my GameMaster). And then decided to begin anew from scratch to have a 20th anniversary compliant system, cuz as we french ppl say : `"y a que les imbéciles qui ne changent pas d'avis."`.<br> 
-
+> 
 > While I hope some other players and gamemasters will enjoy this piece of code, this still is **my own take** on the concept, and might not be suitable nor to the liking of everyone.<br>
 > Whether you like it or not, you're welcome to let me know on the discord server.<br>
 > Though I gave lots of thoughts on lots of points about this system, it can/should/will evolve, and you're also welcome to pitch new ideas, report bugs and, through careful lobbying/constructive criticism, get me to change my mind about some things.<br>
