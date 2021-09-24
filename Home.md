@@ -7,6 +7,6 @@
               (_/                                 
 ```
 
-Welcome to the wiki for Mage-Fr, have a look around.
-Here's a table of contents (basically what you get from the sidebar, only nicer)
+Welcome to the wiki for Mage-Fr, have a look around.<br>
+Here's the table of contents (basically what you get from the sidebar, only nicer) :<br>
 
