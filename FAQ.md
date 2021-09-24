@@ -10,5 +10,5 @@ It is well within your rights as a rulebook owner to have a digital copy of the 
 > Q : That's not the way the real game actually works !<br>
 > Q : That's not in the book !<br>
 > Q : It does not enforce/allow some rule/concept from the book !<br>
-A : You're free to chose another Mage 20e system for Foundry that's more to your liking.
-As an alternative to picking another system, you're also free to raise your concerns over on the dedicated discord server.
+A : You're free to chose another Mage 20e system for Foundry that's more to your liking.<br> 
+As an alternative to picking another system, you're also free to raise your concerns over on the [Mage-Fr discord server](https://discord.gg/3CC876Z2). (you can also, in a lesser capacity, tag `Carter_DC#1097` on Foundry's own, on the french 'Fonderie' or on the League's).<br> 
