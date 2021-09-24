@@ -1,10 +1,10 @@
 ## BASE RESOURCES
 
 [[/images/resources_01.png|Resources]]
-* Base resources Health and Willpower are common to all actor Type (NPCs, sleepers, Mages, etc..).<br>
-* Default Health is maxed at 7 and default Willpower is maxed at 5, as per default human values.<br>
-* These are represented within the sheet header by a max value number of green boxes.<br>
-* Both share the same concept of 3 severity levels : bashing, lethal and aggravated, respectively red, red with one tic, red with 2 crossed tics.<br>
+⮚ Base resources Health and Willpower are common to all actor Type (NPCs, sleepers, Mages, etc..).<br>
+⮚ Default Health is maxed at 7 and default Willpower is maxed at 5, as per default human values.<br>
+⮚ These are represented within the sheet header by a max value number of green boxes.<br>
+⮚ Both share the same concept of 3 severity levels : bashing, lethal and aggravated, respectively red, red with one tic, red with 2 crossed tics.<br>
 
 > The rationale behind Health and Willpower functioning in a similar fashion is the following : <br>
 > Though one could argue that Health/Wounds and Willpower have different concepts (ie: Willpower is supposed to be a reserve of points), the use of willpower point could be assimilated to a wound to the Willpower.<br>
