@@ -1,4 +1,4 @@
-This is merely preemptive at this point, since no one has asked me anything yet.<br>
+> This is merely preemptive at this point, since no one has asked me anything yet ^^.<br>
 
 Q : Where are all the items, backgrounds, merits & flaws etc...<br>
 > A : There are none within this system. Mostly because of copyright issues, secondly cuz compendiums are by definition localized, and I feel like ppl might not agree with having french items and journals all over the place. And lastly because I feel it's more flexible that way.<br>
