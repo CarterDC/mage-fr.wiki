@@ -1,1 +1,1 @@
-[FAQ](../wiki/FAQ.md)
+[FAQ](../wiki/FAQ)
