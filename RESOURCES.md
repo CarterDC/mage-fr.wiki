@@ -44,6 +44,8 @@
 * As the tooltip explains, left-click adds a Quintessence point or removes a Paradox point, and right-clicking does the exact opposite.<br>
 * Unlike the original rule system, this does not allow for overlapping paradox points over quintessence ones, but still prevents having more Quintessence than what your Paradox permits.<br>
 
-`🛈 A system setting allows the GM to **prevent players from seeing their Paradox points**. Be advised that if players can't see their paradox points, they'll also be forbidden to add/remove Quintessence by themselves !<br>`
+```
+🛈 A system setting allows the GM to **prevent players from seeing their Paradox points**. Be advised that if players can't see their paradox points, they'll also be forbidden to add/remove Quintessence by themselves !
+```
 
 * A feature for permanent Paradox point is envisioned and might make it at some point.<br>
