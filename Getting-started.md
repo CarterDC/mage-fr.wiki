@@ -8,13 +8,13 @@
 
 ## Too Long Still Read A Bit
 
-1. You're a Mage fcol ! Not a lame ass sleeper ! Experiment, click on things. There are **context menus**, **tooltip-text** and **drag n drop** all around. You're most likely not gonna break anything (least anything that's not fixable by a GM anyway).
+1. You're a Mage fcol ! Not a lame ass sleeper ! Experiment, click on things. There are **context menus**, **tooltip-text** and **DragNDrop** all around. You're most likely not gonna break anything (least anything that's not fixable by a GM anyway).
 
 2. Soo, you had to click on the health/willpower bar, didn't you ? And now you're wondering how to remove all these nasty red wounds. Well it's **right-click**. Same goes for your `Quintessence/Paradox bar` (it's written in the tooltip-text). _As for most 'circular' or 'two-ways' concepts you can left-click one way and right-click the other. That is, unless your GM activated some options to specifically prevent you, mere player, to remove aggravated wounds or even see your own paradox points._
 
 3. You know the guy that just read the TLDR, well, I lied to him. As a Mage you should know **how to properly create effects** right, well you don't click and roll the 'Arete' trait _(Well you could if you were lame, or if your GM told you to, he's probably right)_. What you wanna do is `ONLY HIGHLIGHT THE SPHERES` that compose the desired effect, click the Big Dice Button, and then you can even click on each bullet in order to have a proper magickal effect. (don't worry, it's still technically an 'Arete' throw with extra step).
 
-4. You know when I told you to click the `Big Dice Button`, like 15 seconds ago ? Well I kinda lied too. When rolling the dice, you always have the option to **shift-click** to make a `quick throw`. A quick throw **bypasses that annoying throw panel**, and rolls straight up with the default options, no questions asked.
+4. You know when I told you to click the `Big Dice Button`, like 15 seconds ago ? Well I kinda lied too. When rolling the dice, you always have the option to `shift-click` to make a `quick throw`. A quick throw **bypasses that annoying throw panel**, and rolls straight up with the default options, no questions asked.
 
 5. Speaking of rolls, you can DragNDrop almost all them to your hotbar ! Drag the dice button from your rotes to the hotbar and shift-click that macro. Hell, highlight 5 traits and drag the Big Dice Button to the hotbar, for all I care. You can even DragNDrop rolls from the context menu of  your combat maneuvers.
 
