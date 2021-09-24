@@ -22,9 +22,12 @@ Q : Shouldn't it have X, Y or Z functionality built-in ?<br>
 > And I'll be most likely happy to discuss them with you in order to shine a light on why I did things this rather than that way, and even being convinced to change/add features.<br>
 > Feel free to hit me on discord (links somewhere everywhere).<br>
 
-Q : Can I use your code to make my own homebrew / other similar rpg system ?
-> A : Well, licence says MIT, so you're free to do whatever with my code.
-> I truly feel like that's a very poor idea but, just open the files and code away !
+Q : Can I use your code to make my own homebrew / other similar rpg system ?<br>
+> A : Well, licence says MIT, so you're free to do whatever with my code.<br>
+> I truly feel like that's a very poor idea but, just open the files and code away !<br>
 
-Q : Why do you always write 'compendiums' instead of 'compendia' ? 
-> A : Well, I could, but I got lots of reasons not to.
+Q : Why is it called Mage-Fr ?<br>
+> A : Cause it's a system for Mage and I'm French (guess all french ppl must be chauvinistic pigs^^).<br>
+
+Q : Why do you always write 'compendiums' instead of 'compendia' ? <br>
+> A : Well, I could, but I got lots of reasons not to.<br>
