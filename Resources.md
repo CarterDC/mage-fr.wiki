@@ -12,7 +12,7 @@
 
 ### Basic use
 
-__**Adding /removing 'wounds' :**__ 
+__Adding /removing 'wounds' :__ 
 * Left-click adds a wound, right-click removes a wound.<br>
 * Left-clicking atop of a wound adds a higher severity wound (ie : adds bashing over nothing, lethal over bashing and aggravated over lethal).<br>
 * Basically right-clicking does the exact opposite, removing wounds one severity level after another.<br>
