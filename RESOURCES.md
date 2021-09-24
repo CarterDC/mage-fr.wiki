@@ -10,6 +10,8 @@ Both share the same concept of 3 severity levels : bashing, lethal and aggravate
 > Though one could argue that Health/Wounds and Willpower have different concepts (ie: Willpower is supposed to be a reserve of points), the use of willpower point could be assimilated to a wound to the Willpower.<br>
 > Also, there exists such a thing as permanent Willpower loss, for which the 'aggravated severity level' makes it pretty obvious on the sheet (and the system setting to prevent players from removing aggravated wounds comes in handy in this case ^^).<br>
 
+***
+
 ### BASIC USE
 
 #### ADDING / REMOVING WOUNDS :
@@ -34,6 +36,8 @@ By default the health bar is always displayed on tokens for playable characters 
 By default this value is `0, 1, 1, 2, 2, 5, 5` as per the pnp character sheet.<br>
 You can change theses values per character, for instance to spread them more evenly on characters that have more than 7 HP, or just removing them altogether to have an overpowered NPC...<br>
 ⚠ Note that you might break things by not conforming to the coma separated values (might fix that at some point^^)<br>
+
+***
 
 ## MAGE SPECIFIC RESOURCES
 
