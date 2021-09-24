@@ -25,3 +25,6 @@ Q : Shouldn't it have X, Y or Z functionality built-in ?<br>
 Q : Can I use your code to make my own homebrew / other similar rpg ?
 > A : Well, licence says MIT, so you're free to do whatever with my code.
 > I truly feel like that's a very bad idea but, just open the files and code away !
+
+Q : Why do you always write 'compendiums' instead of 'compendia' ? 
+> A : Well, I could, but I got lots of reasons not to.
