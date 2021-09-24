@@ -37,16 +37,14 @@
 * You can change theses values per character, for instance to spread them more evenly on characters that have more than 7 HP, or just removing them altogether to have an overpowered NPC...<br>
 ⚠ Note that you might break things by not conforming to the coma separated values (might fix that at some point^^)<br>
 
-## Mage specific resources
+## MAGE SPECIFIC RESOURCES
 
 * Both Quintessence and Paradox resources share a common UI. This is an in-line version of the Quintessence / Paradox circle present on the pen'n paper sheets. <br>
 * As a pair of values they are considered by the system as a single 'Magepower' resource.
 * As the tooltip explains, left-click adds a Quintessence point or removes a Paradox point, and right-clicking does the exact opposite.<br>
 * Unlike the original rule system, this does not allow for overlapping paradox points over quintessence ones, but still prevents having more Quintessence than what your Paradox permits.<br>
 
-```
-🛈 A system setting allows the GM to **prevent players from seeing their Paradox points**.
-Be advised that if players can't see their paradox points, they'll also be forbidden to add/remove Quintessence by themselves !
-```
+> 🛈 A system setting allows the GM to **prevent players from seeing their Paradox points**.
+> Be advised that if players can't see their paradox points, they'll also be forbidden to add/remove Quintessence by themselves !
 
 * A feature for permanent Paradox point is envisioned and might make it at some point.<br>
