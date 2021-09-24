@@ -1,7 +1,7 @@
 > This is merely preemptive at this point, since no one has asked me anything yet ^^.<br>
 
 Q : Where are all the items, backgrounds, merits & flaws etc...<br>
-> A : There are none within this system. Mostly because of copyright issues, secondly cuz compendiums are by definition localized, and I feel like ppl might not agree with having french items and journals all over the place. And lastly because I feel it's more flexible that way.<br>
+> A : There aren't any within this system. Mostly because of copyright issues, secondly cuz compendiums are by definition localized, and I feel like ppl might not agree with having french items and journals all over the place. And lastly because I feel it's more flexible that way.<br>
 
 > However there are compendium modules around on the internet.<br>
 > Some may be on the heavily copyright infringing kind though, reason why they're not listed here nor on the discord server. But feel free to ask around, curate your own compendium or even get an existing one and port it to your own language.<br>
