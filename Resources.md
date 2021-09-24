@@ -12,6 +12,7 @@
 
 ### Basic use
 
+__**Adding /removing 'wounds' :**__ 
 * Left-click adds a wound, right-click removes a wound.<br>
 * Left-clicking atop of a wound adds a higher severity wound (ie : adds bashing over nothing, lethal over bashing and aggravated over lethal).<br>
 * Basically right-clicking does the exact opposite, removing wounds one severity level after another.<br>
@@ -20,6 +21,11 @@
 
 * Both resources can be displayed as bars on the tokens.<br>
 * By default the health bar is always displayed on tokens for playable characters (can be modified in token/prototype-token config).<br>
+
+* Willpower trait can be highlighted like any trait and rolled with a click (or shit-click) on the Big Dice Button.
+* Roll will be made using the max willpower value, regardless of willpower points left in the reserve.
+
+* Text under the health bar displays a 'status' and the actual health malus (whether it being used or not as per the system settings).
 
 ### Advanced use
 
