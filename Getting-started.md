@@ -10,9 +10,7 @@
 
 1. You're a Mage fcol ! Not a lame ass sleeper ! Experiment, click on things. There are **context menus**, **tooltip-text** and **drag n drop** all around. You're most likely not gonna break anything (least anything that's not fixable by a GM anyway).
 
-2. Soo, you had to click on the health/willpower bar, didn't you ? And now you're wondering how to remove all these nasty red wounds. Well it's **right-click**. Same goes for your `Quintessence/Paradox bar` (it's written in the tooltip-text).
-
-2.b As for most 'circular' or 'two-ways' concepts you can left-click one way and right-click the other. That is, unless your GM activated some options to specifically prevent you, mere player, to remove aggravated wounds or even see your own paradox points.
+2. Soo, you had to click on the health/willpower bar, didn't you ? And now you're wondering how to remove all these nasty red wounds. Well it's **right-click**. Same goes for your `Quintessence/Paradox bar` (it's written in the tooltip-text). _As for most 'circular' or 'two-ways' concepts you can left-click one way and right-click the other. That is, unless your GM activated some options to specifically prevent you, mere player, to remove aggravated wounds or even see your own paradox points._
 
 3. You know the guy that just read the TLDR, well, I lied to him. As a Mage you should know **how to properly create effects** right, well you don't click and roll the 'Arete' trait _(Well you could if you were lame, or if your GM told you to, he's probably right)_. What you wanna do is `ONLY HIGHLIGHT THE SPHERES` that compose the desired effect, click the Big Dice Button, and then you can even click on each bullet in order to have a proper magickal effect. (don't worry, it's still technically an 'Arete' throw with extra step).
 
@@ -22,9 +20,9 @@
 
 6. Speaking of DragNDrop, you can obviously drag items onto your character sheet (from a compendium or the sidebar), but you can also DragNDrop Journals to populate some of your Bio, like Faction, Attitude etc...
 
-6b. You can reorganize most categories (in `edition mode` only), like Abilities, Backgrounds, Merits & Flaws, etc... by dragging your own items onto one another to have them switch places and stick to that place forever. 
+7. You can reorganize most categories (in `edition mode` only), like Abilities, Backgrounds, Merits & Flaws, etc... by dragging your own items onto one another to have them switch places and stick to that place forever. 
 
-7. Regular players don't have the same permissions as GMs do ; there are some actions they can't accomplish. You can't give yourself XP for instance. Your GM might have locked your sheet in `game mode` and you can't modify important values anymore (anything that cost XP basically). And there are even parts of your own character sheet that you won't ever see.
+8. Regular players don't have the same permissions as GMs do ; there are some actions they can't accomplish. You can't give yourself XP for instance. Your GM might have locked your sheet in `game mode` and you can't modify important values anymore (anything that cost XP basically). And there are even parts of your own character sheet that you won't ever see.
 
 ## Faaar Too Long, M'onna Read It Anyway
 
