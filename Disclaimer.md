@@ -16,6 +16,8 @@
 > Whether you like it or not, you're welcome to let me know on the discord server.<br>
 > Though I gave lots of thoughts on lots of points about this system, it can/should/will evolve, and you're also welcome to **pitch new ideas**, **report bugs** and, through **careful lobbying/constructive criticism**, get me to change my mind about some things.<br>
 
+> Oh, and by the way, my main is a Virtual Adept, go figure...
+
 ***
 
 ### What Mage-Fr is and what it does
