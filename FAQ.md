@@ -1,7 +1,7 @@
 This is merely preemptive at this point, since no one has asked me anything yet.<br>
 
 Q : Where are all the items, backgrounds, merits & flaws etc...<br>
-> A: There are none within this system. Mostly because of copyright issues, secondly cuz compendiums are by definition localized, and I feel like ppl might not agree with having french items and journals all over the place. And lastly because I feel it's more flexible that way.<br>
+> A : There are none within this system. Mostly because of copyright issues, secondly cuz compendiums are by definition localized, and I feel like ppl might not agree with having french items and journals all over the place. And lastly because I feel it's more flexible that way.<br>
 
 > However there are compendium modules around on the internet.<br>
 > Some may be on the heavily copyright infringing kind though, reason why they're not listed here nor on the discord server. But feel free to ask around, curate your own compendium or even get an existing one and port it to your own language.<br>
@@ -10,5 +10,18 @@ Q : Where are all the items, backgrounds, merits & flaws etc...<br>
 Q : That's not the way the real game actually works !<br>
 Q : That's not in the book !<br>
 Q : It does not enforce/allow some rule/concept from the book !<br>
-> A : You're free to chose another Mage 20e system for Foundry that's more to your liking.<br> 
-> As an alternative to picking another system, you're also free to raise your concerns over on the [Mage-Fr discord server](https://discord.gg/3CC876Z2). (you can also, in a lesser capacity, tag `Carter_DC#1097` on Foundry's own, on the french 'Fonderie' or on the League's).<br> 
+> A : These aren't questions.
+> Anyway, You're free to chose another M20e system for Foundry that's more to your liking.<br> 
+> As an alternative, you're also free to raise your concerns (in a respective and constructive manner) over on the [Mage-Fr discord server](https://discord.gg/3CC876Z2). (you can also, in a lesser capacity, tag `Carter_DC#1097` on Foundry's own, on the french 'Fonderie' or on the League's).<br>
+> I might at some point create a specific channel for that if the need ever arise. 
+
+Q : Why does that particular feature of the system works that way ?
+Q : Couldn't this feature work differently, like '<-insert good idea here' ?
+Q : Shouldn't it have X, Y or Z functionality built-in ? 
+> A : Well, these are good questions ! 
+> And I'll be most likely happy to discuss them with you in order to shine a light on why I did things this rather than that way, and even being convinced to change/add features.
+> Feel free to hit me on discord (links somewhere everywhere).
+
+Q : Can I use your code to make my own homebrew / other similar rpg ?
+> A : Well, licence says MIT, so you're free to do whatever with my code.
+> I truly feel like that's a very bad idea but, just open the files and code away !
