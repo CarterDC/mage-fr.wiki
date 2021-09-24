@@ -27,7 +27,9 @@
 * It offers a fair level of automation, however, most of it is either optional (see system settings) or user activated (context menus and various buttons).<br>
 * It tries not to enforce many rules, usually just presenting standard values and cues as a default/suggestion, while letting the user choose his own parameters should he prefer.<br>
 * In addition to Foundry-VTT's base content, it adds some more free to use/distribute icons, and some original images/assets.<br>
-* It also provides features **aimed at the roleplay side** of things rather than just the rules. ie : Personal descriptions/ journal, notable achievements/events, contact list, and even a **paradigm system** that can override your whole sheet in one step.  
+* It also provides features **aimed at the roleplay side** of things rather than just the rules. ie : Personal descriptions/ journal, notable achievements/events, contact list, and even a **paradigm system** that can override your whole sheet in one step.
+* Does contain 2 functions stolen from stackoverflow.
+* Also, might contain nuts.
 
 ***
 
@@ -42,3 +44,4 @@
 * It is not a (cheap) ripoff of some other guy's system with some values changed in the code.<br>
 * Aamof, it does not contain any code from any other system for Foundry VTT (except maybe a few lines from DnD5e).<br>
 * It is not free of bugs.<br>
+* Hasn't been proven beyond the shadow of a doubt not to contain any traces of nuts.
