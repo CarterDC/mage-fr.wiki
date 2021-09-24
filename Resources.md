@@ -1,5 +1,6 @@
 ## Base resources
 
+[[/images/resources_01.png|Resources]]
 * Base resources Health and Willpower are common to all actor Type (NPCs, sleepers, Mages, etc..).<br>
 * Default Health is maxed at 7 and default Willpower is maxed at 5, as per default human values.<br>
 * These are represented within the sheet header by a max value number of green boxes.<br>
