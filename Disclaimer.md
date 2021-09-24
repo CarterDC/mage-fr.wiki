@@ -10,7 +10,7 @@
 > From MTA, I kept the traits clicking approach to dice throwing.<br>
 > Watched some tutorials and read a lot of code from Foundry VTT, Dnd5e, W3Schools and MDN... and that's basically it.<br>
 > 
-> Two months later I had a working prototype with half made up rules mashed together from V1 to V3 (thx to my GameMaster). And then decided to begin anew from scratch to have a 20th anniversary compliant system, cuz as we french ppl say : `"y a que les imbéciles qui ne changent pas d'avis."`.<br> 
+> Two months later I had a working prototype with half made up rules mashed together from V1 to V3 (thx to my GameMaster). And then decided to begin anew from scratch to have a 20th anniversary compliant system, cuz as we french ppl say : `"y a que les imbéciles qui ne changent pas d'avis."`. It's almost been four more months now and a beta release is nearing.<br> 
 > 
 > While I hope some other players and GameMasters will enjoy this piece of code, this still is **my own take** on the concept, and might not be suitable nor to the liking of everyone.<br>
 > Whether you like it or not, you're welcome to let me know on the discord server.<br>
