@@ -1,4 +1,4 @@
-## Base resources
+## BASE RESOURCES
 
 [[/images/resources_01.png|Resources]]
 * Base resources Health and Willpower are common to all actor Type (NPCs, sleepers, Mages, etc..).<br>
@@ -10,24 +10,26 @@
 > Though one could argue that Health/Wounds and Willpower have different concepts (ie: Willpower is supposed to be a reserve of points), the use of willpower point could be assimilated to a wound to the Willpower.<br>
 > Also, there exists such a thing as permanent Willpower loss, for which the 'aggravated severity level' makes it pretty obvious on the sheet (and the system setting to prevent players from removing aggravated wounds comes in handy in this case ^^).<br>
 
-### Basic use
+### BASIC USE
 
-_**Adding /removing 'wounds' : **_
+#### ADDING / REMOVING WOUNDS :
 * Left-click adds a wound, right-click removes a wound.<br>
 * Left-clicking atop of a wound adds a higher severity wound (ie : adds bashing over nothing, lethal over bashing and aggravated over lethal).<br>
 * Basically right-clicking does the exact opposite, removing wounds one severity level after another.<br>
 
 * Successively clicking on a box will add/remove wounds up to that box, and then proceed to add/remove wounds of the next severity.<br>
 
-* Both resources can be displayed as bars on the tokens.<br>
-* By default the health bar is always displayed on tokens for playable characters (can be modified in token/prototype-token config).<br>
-
+#### ROLLING WILLPOWER :
 * Willpower trait can be highlighted like any trait and rolled with a click (or shit-click) on the Big Dice Button.
 * Roll will be made using the max willpower value, regardless of willpower points left in the reserve.
 
 * Text under the health bar displays a 'status' and the actual health malus (whether it being used or not as per the system settings).
 
-### Advanced use
+#### RESOURCE BARS ON TOKENS :
+* Both resources can be displayed as bars on the tokens.<br>
+* By default the health bar is always displayed on tokens for playable characters (can be modified in token/prototype-token config).<br>
+
+### ADVANCED USE
 
 * As a GM you have access to context menus, specifically on the resources texts, in order to change the default values Max Health and Max Willpower.<br>
 * You can also change the dice pool penalty associated with each wound level (used by default if you have 'use health malus' checked in system setting). <br>
