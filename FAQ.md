@@ -26,6 +26,9 @@ Q : Can I use your code to make my own homebrew / other similar rpg system ?<br>
 > A : Well, licence says MIT, so you're free to do whatever with my code.<br>
 > I truly feel like that's a very poor idea but, just open the files and code away !<br>
 
+Q : Can I play Vampire\Werewolf 20th ed. with it ?
+> A : Not at the moment, but I'm thinking about it. I wish I had the rule-books for theses (wink wink).
+
 Q : Why is it called Mage-Fr ?<br>
 > A : Cause it's a system for Mage and I'm French (guess all french ppl must be chauvinistic pigs^^).<br>
 
