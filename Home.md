@@ -9,7 +9,7 @@ WIP
 ```
 
 Welcome to the wiki for Mage-Fr, have a look around.
-May I suggest that you start your reading with the [Disclaimer](../wiki/Disclaimer) and [FAQ](../wiki/FAQ) ? <br>
+You might want to start your readings with the [Disclaimer](../wiki/Disclaimer) and the [FAQ](../wiki/FAQ). <br>
 
 ## ⚠ This is still an alpha version for testing purposes only! 
 ## ⚠ Do not use for game sessions unless your ready to lose / redo your world / actors / items with each new update ! 
