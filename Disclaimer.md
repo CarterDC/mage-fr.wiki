@@ -39,7 +39,7 @@
 * It **does not contain any compendium of any kind**, be it actors, items or journals ; however, support for compendium modules is provided (ie : any item compendium named "base-abilities-XXX" will be used to populate abilities on actor creation.)<br>
 * It does not contain any pre-made backgrounds, merits and flaws, weapons, or equipment ; however, all of these can be made in-game, or be added by any outside compendium module.<br> 
 * It does not contain any actual descriptions from any official rule-book ; however, it contains generic descriptions for attributes, spheres, talents, skills and knowledges, as well as template descriptions to help the end user make the most of it and create it's own as he sees fit.<br>
-ℹ It is worth noting at this point that **a module with non-copyright infringing compendiums** might be already avail by the time this system is officially released.<br>
+ℹ It is worth noting at this point that **a module containing non-copyright-infringing compendiums** might be already available by the time this system is officially released.<br>
 * It does not enforce many rules. Though is has a fair level of automation, most of it is either optional (see system settings) or user activated (context menus and various buttons).<br>
 * It **does not provide maps, nor music, nor copyrighted text/images.**<br>
 * It is not a (cheap) ripoff of some other guy's system with some values changed in the code.<br>
