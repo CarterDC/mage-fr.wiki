@@ -10,7 +10,7 @@ WIP
 
 Welcome to the wiki for Mage-Fr, have a look around.
 You might want to start your readings with the [Disclaimer](../wiki/Disclaimer) and the [FAQ](../wiki/FAQ).<br>
-Or maybe you'd just like to [get started already](../wiki/Getting started)<br>
+Or maybe you'd just like to [get started already](../wiki/Getting-started)<br>
 
 ## ⚠ This is still an alpha version for testing purposes only! 
 ## ⚠ Do not use for game sessions unless your ready to lose / redo your world / actors / items with each new update ! 
