@@ -14,6 +14,7 @@ Or maybe you'd just like to [get started already](../wiki/Getting-started)<br>
 
 ## ⚠ This is still an alpha version for testing purposes only! 
 ## ⚠ Do not use for game sessions unless your ready to lose / redo your world / actors / items with each new update ! 
+## ⚠ No migration script will be implemented until V1 !
 
 It's most likely that this wiki will not be kept up to date, but it should still provide some solid knowledge.<br>
 It might also be chock full of typos and other weirdly french phrasings.<br>
