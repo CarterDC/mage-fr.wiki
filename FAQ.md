@@ -27,7 +27,8 @@ Q : Can I use your code to make my own homebrew / other similar rpg system ?<br>
 > If you're planning on implementing other WOD IPs, maybe just ask me (I might know a thing or two about how this system is coded ^^).<br>
 
 Q : Can I play Vampire\Werewolf 20th ed. with it ?
-> A : Not at the moment, but I'm thinking about it. I wish I had the rule-books for theses (wink wink).
+> A : Not at the moment, but I'm thinking about it.
+> (someone very nice gave me illegal copies of both rulebooks so I'm all set, thx again mate !).<br>
 
 Q : Why is it called Mage-Fr ?<br>
 > A : Cause it's a system for Mage and I'm French (guess all french ppl must be chauvinistic pigs^^).<br>
