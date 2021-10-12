@@ -1,5 +1,5 @@
 # GENERAL
-
+* Example of +1 Strength and -2 Dexterity : <br>
           [[/images/ae_04.png|Effect of Active Effects]]<br>
 * As a GameMaster, you're allowed to 'See' and also 'Create', 'Edit', 'Disable' and 'Remove' Active Effects directly from the AE section on each ActorSheet (at bottom of the 'EXTRA' tab).
 * Alternatively you can do the same on some Items, **limited to 1 Active Effect** (theses can have multiple overrides anyway) and only on specific types : **Backgrounds**,** Merits & Flaws**, and **Equipable Misc Items** (more item types might be eligible in the future).<br> 
@@ -13,10 +13,14 @@
 * Default stat will always be 'Strength', or rather `stats.attributes.stre.value`, hopefully clicking on the edit button will display a dynamic list of all available stats to chose from, without the need for typing anything and making typos.<br>
           [[/images/ae_03.gif|Active Effect On Items]]<br>
 ⚠ Be mindful that the whole list of Stats is dynamic and auto-generated, meaning that it only provides stats that actually exist on the actors of your world. If you got no actors, then you'll have an empty list of stats.<br>
-* You can still input a value by typing it or even use the vanilla AE panel (see below). 
+* You can still input a value by typing it or even use the [vanilla AE panel (see below)](#advanced). <br> 
 
 ## MODIFICATION
 
+* You can disable ActiveEffects at all time by going to the EXTRA tab and clicking the disable button (in edition-mode).<br> 
+* Alternatively, if the effect comes from an equipable Item, you can just unEquip said item and voilà !<br> 
+⚠ You can always Add, Edit or Remove ActiveEffects that were created directly on an actor, however,Foundry-VTT still does not allow for any of that on Owned Items.<br>
+ℹ Anyway, here's a nifty trick to bypass that limitation. Since the system allows for Drag-drop in edition mode, unlock the category of your choice, an drag-drop your item to the sidebar (in the item directory obviously). Then you're allowed to create, edit or remove your Active Effect like with any unOwned item. When you're done, delete the original one from the actor and drag-drop your new and improved version. There you go, free tip from me to you.<br>   
 
 # ADVANCED
 
