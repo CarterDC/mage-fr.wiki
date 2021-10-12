@@ -1,7 +1,6 @@
 # GENERAL
 
 ℹ Most of the time they're just glorified placeholders for a useful but lonely page number (these page numbers are real life savers though, don't discard them too quickly).<br>
-[right configuration](../wiki/Compendium-management#trait-descriptions)
 <br>
 * System Descriptions are usually displayed in editor fields, they are a way to present relevant gameplay information, that players are not allowed to overwrite (they've got their own 'display Description' to play with).<br>
           [[/images/sysDesc_01.png|classic sysDesc in attribute]]<br>
@@ -10,7 +9,9 @@
 * As the system is meant to be respectful of the [Dark Pack](https://www.worldofdarkness.com/dark-pack), these descriptions are written by yours truly, and, most of the time very generic (one description for all attributes, one for all talents, etc..).<br>
 <br>
 ℹ The reason why these descriptions are the way they are is a bit complicated and partly involves why actors have some innate Traits like attributes and spehres when some other Traits are Items (abilities, backgrounds etc..). So I won't go into much detail about the why and will instead focus on the how.<br>
+[right configuration](../wiki/Compendium-management#trait-descriptions)
 <br>
+
 * In a standalone configuration, the system creates system descriptions from the localization file pushed into an html template, using tags and css rules in order to display nicely.<br>
 * When a Compendium is present with the [right configuration](../wiki/Compendium-management#trait-descriptions), systemDescriptions are extracted from the relevant JournalEntry.<br>
 * Theses templates are here for your convenience, but feel free to do something else entirely if you so choose (it's even stipulated in the 5th point of the default description if I'm not mistaken).<br>
