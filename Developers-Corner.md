@@ -20,7 +20,7 @@ Other than that, shit should be pretty standard or at least straight forward.<br
 
 ## ACTOR AND ITEM CLASSES
 Actors as well as items use a 'base-class' prefixed 'M20e' that extends either `Actor` or `Item`.<br>
-Thanks to a trick derived from the Pf2e system and ported to JS, Mage-Fr can use 'subClasses' for either actors and items, that allows for cleaner code and, most of all, overrides of base functions for specific actorTypes or itemTypes without the need for long switch/case in each function that should provide specific behavior.<br>
+Thanks to a trick derived from the Pf2e system and ported to JS, Mage-Fr can use 'subClasses' for either actors and items, that allows for cleaner code and, most of all, overrides of base functions for specific actorTypes or itemTypes without the need for nasty `switch/case` in each function that should provide specific behavior.<br>
 
 ### The trick goes like this : <br>
 An object is created in the main, that links an itemType to a specific Class, in this instance `M20eRoteItem `is itself an extension of the `M20eRollableItem`, because, why not ! <br>
