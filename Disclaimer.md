@@ -43,6 +43,6 @@
 * It does not enforce many rules. Though is has a fair level of automation, most of it is either optional (see system settings) or user activated (context menus and various buttons).<br>
 * It **does not provide maps, nor music, nor copyrighted text/images.**<br>
 * It is not a (cheap) ripoff of some other guy's system with some values changed in the code.<br>
-* Aamof, it does not contain any code from any other system for Foundry VTT (except maybe a few lines from DnD5e).<br>
+* Aamof, it does not contain any code from any other system for Foundry VTT (it did contain 2 lines from DnD5e at some point).<br>
 * It is not free of bugs.<br>
 * Hasn't been proven beyond the shadow of a doubt not to contain any traces of nuts.
