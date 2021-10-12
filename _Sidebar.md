@@ -6,20 +6,20 @@ Getting Started
 * [Quick start](../wiki/Quick-start)<br>
 
 Base Knowledge
-* [Creating new Characters](../wiki/Base-Knowledge#creating-new-actors)<br>
-* [Character Sheet overview](../wiki/Character-sheet-overview)<br>
-* [Creating / Editing Items](../wiki/Base-Knowledge#creating-and-editing-items)<br>
-* [Rolling the Dice](../wiki/Rolling-the-dice)<br>
+* [Creating new Characters](../wiki/Base-Knowledge#creating-new-actors)<br> - Soon™
+* [Character Sheet overview](../wiki/Character-sheet-overview)<br> - Soon™
+* [Creating / Editing Items](../wiki/Base-Knowledge#creating-and-editing-items)<br> - Soon™
+* [Rolling the Dice](../wiki/Rolling-the-dice)<br> - Soon™
 
 Advanced Knowledge
-* [System Settings](../wiki/System-settings)<br>
-* [Traits and Stats](../wiki/Traits-and-stats)<br>
-* [Base Items](../wiki/Base-items)<br>
-* [Rollable Items](../wiki/Rollable-items)<br>
-* [Paradigm Item](../wiki/Paradigm-item)<br>
-* [Active Effects](../wiki/Active-effects)<br>
+* [System Settings](../wiki/System-settings)<br> - Soon™
+* [Traits and Stats](../wiki/Traits-and-stats)<br> - Soon™
+* [Base Items](../wiki/Base-items)<br> - Soon™
+* [Rollable Items](../wiki/Rollable-items)<br> - Soon™
+* [Paradigm Item](../wiki/Paradigm-item)<br> - Soon™
+* [Active Effects](../wiki/Active-effects)<br> - Soon™
 
 Virtual Adepts
-* [System Descriptions](../wiki/System-descriptions)<br>
-* [Compendium Management](../wiki/Compendium-management)<br>
+* [System Descriptions](../wiki/System-descriptions)<br> - Soon™
+* [Compendium Management](../wiki/Compendium-management)<br> - Soon™
 * [Developers Corner](../wiki/Developers-corner)<br>
