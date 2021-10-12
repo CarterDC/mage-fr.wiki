@@ -1,6 +1,5 @@
 todo : either resize image or have an animated gif instead !
 # GENERAL
-          [[/images/actor_sheet_01.png|Actor Sheet Fr]]<br>
 ## DESIGN
 * Mage-Fr's Actor Sheets are not meant to be pretty, they are meant to be pretty plain by choice. Their design is fairly classic amongst Foundry-VTT systems : pretty much the default Foundry navigation tabs, default parchment background, default main font, main color is also pretty similar to foundry's own. And their base layout is also fairly standard for Foundry-VTT, header with picture name and resources, navigation tabs, and body section with stats in columns and rows (yeah originality!).<br>
 
@@ -10,7 +9,7 @@ todo : either resize image or have an animated gif instead !
 * As a bonus, they also have no borders inside borders inside double borders inside 3D borders inside a border (I may have forgotten one border down the line, sry).<br>
 
 ℹ I do realize that accessibility is an issue for some people (I'm getting pretty old and impaired myself), and have thought about scalability, but as it tuns out, Foundry-VTT allows for graphical scaling in most browsers (ctrl +/- might not work depending on the element that's focused, but setting the zoom factor for the whole page should do the trick). It's not pretty, but it works well, and as a matter of facts it's also useful the other way around (zooming out), since the sheet is still quite big for some people, especially in 1080p.) <br>
-
+          [[/images/actor_sheet_01.png|Actor Sheet Fr]]<br>
 ## FUNCTIONALITY 
 * The sheet is definitely not keyboard friendly (mostly because I didn't know how to manage that in the beginning of this project). So usage of the mouse is necessary.<br>
 
@@ -21,7 +20,31 @@ todo : either resize image or have an animated gif instead !
 * Speaking of context, there are context menus all around, sometime just to bypass the edition lock and edit a single trait, and some of them are only accessible to GameMasters.
 
 # BASIC USAGE
-todo : move some options from above that shoudl belong here ! 
+## TITLE BAR
+* Creation mode lock
+* Prototype token button
+## HEADER
+* image
+* big dice button
+### name, personal journal entry, context menu (paradigm, aliases).
+### resources
+### mage power 
+## ATTRIBUTES
+## ABILITIES
+## MAGICK
+## SPHERES
+## ROTES
+## DESCRIPTION
+## BACKGROUNDS
+## MERITS AND FLAWS
+## GEAR
+## MISC GEAR
+## EXPERIENCE
+## CONTACTS
+## CHRONICLE
+## ACTIVE EFFECTS
 
 
 # ADVANCED USAGE
+warning about synthetic actors (see prototype token).
+paradigm item
