@@ -22,7 +22,7 @@
 * You can disable ActiveEffects at all time by going to the EXTRA tab and clicking the disable button (in edition-mode).<br> 
 * Alternatively, if the effect comes from an equipable Item, you can just unEquip said item and voilà !<br> 
           [[/images/ae_05.png|Bulletproof vest]]<br>
-⚠ You can always Add, Edit or Remove ActiveEffects that were created directly on an actor, **however, Foundry-VTT still does not allow** for any of that on** Owned Items**.<br>
+⚠ You can always Add, Edit or Remove ActiveEffects that were created directly on an actor, **however, Foundry-VTT still does not allow** for any of that on **Owned Items**.<br>
 ℹ Anyway, here's a nifty trick to bypass that limitation. Since the system allows for Drag-drop in edition mode, unlock the category of your choice, an drag-drop your item to the sidebar (in the item directory obviously). Then you're allowed to create, edit or remove your Active Effect like with any unOwned item. When you're done, delete the original one from the actor and drag-drop your new and improved version. There you go, free tip from me to you.<br>   
 
 # ADVANCED
