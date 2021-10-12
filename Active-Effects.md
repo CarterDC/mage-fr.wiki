@@ -12,6 +12,7 @@
 * A dropdown box provides the default foundry methods (maybe just stick with 'add' at this point^^). If you wanted to, like, give a malus to some stat, that'd would still be 'add' but with a negative value.<br>
 * Default stat will always be 'Strength', or rather `stats.attributes.stre.value`, hopefully clicking on the edit button will display a dynamic list of all available stats to chose from, without the need for typing anything and making typos.<br>
           [[/images/ae_03.gif|Active Effect On Items]]<br>
+
 ⚠ Be mindful that the whole list of Stats is dynamic and auto-generated, meaning that it only provides stats that actually exist on the actors of your world. If you got no actors, then you'll have an empty list of stats.<br>
 * You can still input a value by typing it or even use the [vanilla AE panel (see below)](#advanced). <br> 
 
@@ -19,6 +20,7 @@
 
 * You can disable ActiveEffects at all time by going to the EXTRA tab and clicking the disable button (in edition-mode).<br> 
 * Alternatively, if the effect comes from an equipable Item, you can just unEquip said item and voilà !<br> 
+          [[/images/ae_05.png|Bulletproof vest]]<br>
 ⚠ You can always Add, Edit or Remove ActiveEffects that were created directly on an actor, however,Foundry-VTT still does not allow for any of that on Owned Items.<br>
 ℹ Anyway, here's a nifty trick to bypass that limitation. Since the system allows for Drag-drop in edition mode, unlock the category of your choice, an drag-drop your item to the sidebar (in the item directory obviously). Then you're allowed to create, edit or remove your Active Effect like with any unOwned item. When you're done, delete the original one from the actor and drag-drop your new and improved version. There you go, free tip from me to you.<br>   
 
