@@ -24,4 +24,4 @@
 `<span class="auto-link" data-link="#1-1">Perception spatiale immédiate</span>`
 Any span element with class "auto-link" will be searched for a link property in it's dataset. This value must be prefixed with a `#` since it's meant to refer to an 'id' attribute (that's basic css selector).<br>
 * Then all you need is any element wih a matching id. In the case of the spheres effects I chose to use numbers, but it doesn't have to be.<br>
-
+[[/images/sysDesc_04.png|auto-link in sphere desc]]<br>
