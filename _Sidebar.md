@@ -6,9 +6,9 @@ Getting Started
 * [Quick start](../wiki/Quick-start)<br>
 
 Base Knowledge
-* [Creating new Characters](../wiki/Creating-new-actors)<br>
+* [Creating new Characters](../wiki/Base-Knowledge#Creating-New-Actors)<br>
 * [Character Sheet overview](../wiki/Character-sheet-overview)<br>
-* [Creating / Editing Items](../wiki/Creating-and-editing-items)<br>
+* [Creating / Editing Items](../wiki/Base-Knowledge#Creating-and-editing-items)<br>
 * [Rolling the Dice](../wiki/Rolling-the-dice)<br>
 
 Advanced Knowledge
