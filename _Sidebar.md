@@ -2,11 +2,11 @@
 [[/images/prime.png|Mage-Fr]]<br>
 
 ***
-[Home](../wiki/Home)
-Getting Started
-* [Disclaimer](../wiki/Disclaimer)
-* [FAQ](../wiki/FAQ)
-* [Quick start](../wiki/Quick-start)
-[Creating new Characters](../wiki/Creating-new-actors)
-[Character Sheet overview](../wiki/Character-sheet-overview)
-[Creating / Editing Items](../wiki/Creating-and-editing-items)
+[Home](../wiki/Home)<br>
+Getting Started<br>
+* [Disclaimer](../wiki/Disclaimer)<br>
+* [FAQ](../wiki/FAQ)<br>
+* [Quick start](../wiki/Quick-start)<br>
+[Creating new Characters](../wiki/Creating-new-actors)<br>
+[Character Sheet overview](../wiki/Character-sheet-overview)<br>
+[Creating / Editing Items](../wiki/Creating-and-editing-items)<br>
