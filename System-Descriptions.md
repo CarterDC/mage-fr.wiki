@@ -5,7 +5,12 @@
 
 * Their main purpose is to provide GameMasters with a clean and useful template to write their own descriptions (usually according to the rulebook).<br>
 
+ℹ The reason why these descriptions are the way they are is a bit complicated and partly involves why actors have some innate traits like attributes and spehres when some other traits are Items (abilities, backgrounds etc..). So I won't go into much detail about the why and will instead focus on the how.<br>
+
 * In a standalone configuration, the system creates system descriptions from the localization file pushed into an html template, using tags and css rules in order to display nicely.<br>
+* When a Compendium is present with the [right configuration](../wiki/Compendium-management) System Descriptions are extracted from the relevant JournalEntry.<br>
+
+
 
 * Character's own Traits ( mostly attributes and spheres ) aren't Items, as such, they don't have to store complex descriptions, instead, they can use either system-generated descriptions or even journal entries (usually stored in a compendium).
 * On the other hand, Items like abilities, backgrounds, etc... are unique and could not easily refer to a single description. That's why they are created with a default system description that can then, be edited individually.
