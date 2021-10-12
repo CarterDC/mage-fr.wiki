@@ -20,6 +20,20 @@ I understand that it's easier to create a new module of compendiums by just **co
 
 ## COLLABORATION 
 I'll gladly provide help if you need to, in order to create your own version of the default Compendium Modules.<br>
-
+A lot of content is already planed to be added in the default modules (backgrounds, merits and flaws from other books or earlier editions...). You can still remind me to 'do it now !' or volunteer to participate in their elaboration.<br>
+If you're missing some useful feature for your Compendium Module, I'd rather you ask for it rather than implementing your own way of doing things that no-one else will get to enjoy.<br>  
 
 # ADVANCED
+
+## BASE ABILITIES
+Nothing much regarding this topic except that in order to have your base abilities compendium be picked up and displayed in the [Actor Creation options](../wiki/Base-Knowledge#creating-new-actors) it just has to contain the string `base-abilities` somewhere in its name (it's label can be whatever you want and will be displayed in the select options).<br>
+The list of base-abilities Compendium is constructed as follows : <br>
+```js
+//system specific : list of all base abilities compendiums
+const baseAbilitiesPacks = [...game.packs.entries()].reduce((acc, [key, value]) => {
+  return value.metadata.name.includes('base-abilities') ?
+    [...acc, {id: key, name: value.metadata.label}] : acc;
+}, []);
+```
+
+## TRAIT DESCRIPTIONS
