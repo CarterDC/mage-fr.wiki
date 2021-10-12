@@ -13,18 +13,18 @@ I guess a disclaimer is needed at this point :<br>
 
 # ADVANCED
 
-Some core functions of Foundry are overridden plain and simple in this module. In the near future I'll most likely use a libwrapper stub in order to lessen some compatibility issues with random modules.
-This includes but not limited to : 
-`CompendiumCollection.prototype.constructor.INDEX_FIELDS`
-`CompendiumCollection.prototype.indexDocument()`
-`Combatant.prototype._getInitiativeFormula()`
-`Hotbar.prototype._onClickMacro()`
-`ChatLog._setRollMode()`
+Some core functions of Foundry are overridden plain and simple in this module. In the near future I'll most likely use a libwrapper stub in order to lessen some compatibility issues with random modules.<br>
+This includes but not limited to : <br>
+* `CompendiumCollection.prototype.constructor.INDEX_FIELDS`<br>
+* `CompendiumCollection.prototype.indexDocument()`<br>
+* `Combatant.prototype._getInitiativeFormula()`<br>
+* `Hotbar.prototype._onClickMacro()`<br>
+* `ChatLog._setRollMode()`<br>
 
-Some Document classes are also overridden with custom ones, obviously actors and items along with their sheets, but also 
-`CONFIG.ChatMessage.documentClass = M20eChatMessage;`
-`CONFIG.ActiveEffect.sheetClass = M20eAeSheet;`
-New new roll class is also used but default one is still present and default.
-`CONFIG.Dice.rolls.push(dice.M20eRoll);`
+Some Document classes are also overridden with custom ones, obviously actors and items along with their sheets, but also :<br>
+* `CONFIG.ChatMessage.documentClass = M20eChatMessage;`<br>
+* `CONFIG.ActiveEffect.sheetClass = M20eAeSheet;`<br>
+New new roll class is also used but default one is still present and default.<br>
+* `CONFIG.Dice.rolls.push(dice.M20eRoll);`<br>
 
-Other than that shit should be pretty standard and compatible.
+Other than that shit should be pretty standard and compatible.<br>
