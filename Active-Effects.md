@@ -4,7 +4,7 @@
 * As a GameMaster, you're allowed to 'See' and also 'Create', 'Edit', 'Disable' and 'Remove' Active Effects directly from the AE section on each ActorSheet (at bottom of the 'EXTRA' tab).
 * Alternatively you can do the same on some Items, **limited to 1 Active Effect** (theses can have multiple overrides anyway) and only on specific types : **Backgrounds**,** Merits & Flaws**, and **Equipable Misc Items** (more item types might be eligible in the future).<br> 
 
-ℹ Also, unlike default Foundry-VTT behavior, ActiveEffects on Stats don't prevent them from being edited. As a matter of facts, the edition value always remains the same, and the ActiveEffects only impact displayed values (and obviously the modified values are used for rolling dice, otherwise, why bother^^).<br>
+ℹ Also, unlike most Systems for Foundry-VTT, here, ActiveEffects on Stats don't prevent them from being edited. As a matter of facts, the edition value always remains the same, and the ActiveEffects only impact displayed values (and obviously the modified values are used for rolling dice, otherwise, why bother ^^).<br>
 
 # BASIC
 
