@@ -19,7 +19,7 @@ The file system is pretty standard as templates are concerned : 'actors', 'apps'
 Other than that, shit should be pretty standard or at least straight forward.<br>
 
 ## ACTOR AND ITEM CLASSES
-Actors as well as items use a 'base-class' prefixed 'M20e' that extends either Actor or Item.<br>
+Actors as well as items use a 'base-class' prefixed 'M20e' that extends either `Actor` or `Item`.<br>
 Thanks to a trick derived from the Pf2e system and ported to JS, Mage-Fr can use 'subClasses' for either actors and items, that allows for cleaner code and, most of all, overrides of base functions for specific actorTypes or itemTypes without the need for long switch/case in each function that should provide specific behavior.<br>
 
 ### The trick goes like this : <br>
@@ -64,4 +64,4 @@ Some Document classes are also overridden with custom ones, obviously actors and
 New new roll class is also used but default one is still present and default.<br>
 * `CONFIG.Dice.rolls.push(dice.M20eRoll);`<br>
 
-Other than that shit should be pretty standard and compatible.<br>
+Other than that, shit should be pretty standard and compatible.<br>
