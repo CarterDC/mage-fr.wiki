@@ -37,3 +37,9 @@ const baseAbilitiesPacks = [...game.packs.entries()].reduce((acc, [key, value]) 
 ```
 
 ## TRAIT DESCRIPTIONS
+In order to provide more accurate descriptions (at least a page number), the system can link some actor traits to a corresponding JournalEntry in a compendium named `trait-desc`.<br>
+It does so by searching the pack index (not the all compendium, for obvious performance reasons) for a flag matching the actor's trait (ie : `attributes.stre`, `spheres.corr` or `magick.resonance`).<br>
+
+It is relevant to note at this point that a future system will take advantage of this flag in order to provide alternate choices of Journal Entries for a single trait. Most notably this will be used for technocratic spheres, for which the flag will be suffixed with `-tech`. Some part of this system is already implemented via an option in the [Paradigm Item](../wiki/Paradigm-item).<br>
+
+
