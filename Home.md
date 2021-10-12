@@ -19,4 +19,4 @@ Or maybe you'd just like to [get started already](../wiki/Getting-started)<br>
 It's most likely that this wiki will not be kept up to date, but it should still provide some solid knowledge.<br>
 It might also be chock full of typos and other weirdly french phrasings.<br>
 
-
+ℹ Is a section of this wiki in dire need of more detailed explanations or is it missing entirely ? Hit me on discord to let me know, I might even get to it at some point ! 
