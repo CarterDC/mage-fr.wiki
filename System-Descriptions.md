@@ -13,7 +13,29 @@
 
 # BASIC
           [[/images/sysDesc_03.png|default System Description]]<br>
-
+* The default system description that plagues most new items, demonstrates pretty well the different html elements that compose a full description.<br>
+* You're however free to only use parts of it, none of it, or to add your own elements with your own styles/rules.<br>
+* Theses should be edited in HTML mode in order not to screw with the template. It's quite easy to copy paste something right outside the element you targeted.<br>
+```html
+<div class="m20e systemDescription">
+    <div class="descHeader">
+      <div class="book">Book</div>
+      <div class="page">Page</div>
+    </div>
+    <div class="descTitle">Default Description</div>
+    <div class="descContent">
+      <p>Template to be edited preferably in HTML mode.</p>
+    </div>
+    <div class="level-description">
+      <div class="bullets">●</div>
+      <div class="title">Title 1:</div>
+      Description can be displayed on multiple lines if it's too long.
+    </div>
+    <div class="descFooter">
+        <p><strong>Note:</strong> Page footer</p>
+    </div>
+</div>
+```
 
 # ADVANCED
 
