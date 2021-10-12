@@ -1,4 +1,5 @@
 # GENERAL
+<ins>text</ins>
 * Example of +1 Strength and -2 Dexterity : <br>
           [[/images/ae_04.png|Effect of Active Effects]]<br>
 * As a GameMaster, you're allowed to 'See' and also 'Create', 'Edit', 'Disable' and 'Remove' Active Effects directly from the AE section on each ActorSheet (at bottom of the 'EXTRA' tab).
