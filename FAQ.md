@@ -1,17 +1,18 @@
 > This is merely preemptive at this point, since no one has asked me anything yet ^^.
 
 Q : Where are all the items, backgrounds, merits & flaws etc...<br>
-> A : There aren't any within this system. Mostly because of copyright issues, secondly cuz compendiums are by definition localized, and I feel like ppl might not agree with having french items and journals all over the place. And lastly because I feel it's more flexible that way.<br>
+> A : There aren't any within this system. Mostly because of copyright issues, secondly cuz compendiums are by definition localized, and I feel like ppl might not enjoy with having french items and journals all over the place. And lastly because I feel it's more flexible that way.<br>
 
-> However there are compendium modules around on the internet.<br>
-> Some may be on the heavily copyright infringing kind though, reason why they're not listed here nor on the discord server. But feel free to ask around, curate your own compendium or even get an existing one and port it to your own language.<br>
-> It is well within your rights as a rulebook owner to have a digital copy of the original material, be it text or images, `for your personal use` in the form of a compendium for instance.<br>
+> However there are should be 2 compendium modules available shortly after the system is released.<br>
+> More on [the subject of Compendiums in here](../wiki/Compendium-management).<br>
+
+> Finally, there may be at some point, some other compendium modules out there that are more heavily on the copyright-infringing side of things. Although I cannot prevent anyone from making them available (nor would I want to anyway), I won't provide any links to them either here or on the discord server.<br>
 
 Q : That's not the way the real game actually works !<br>
 Q : That's not in the book !<br>
 Q : It does not enforce/allow some rule/concept from the book !<br>
 > A : These aren't questions.<br>
-> Anyway, You're free to chose another M20e system for Foundry that's more to your liking.<br> 
+> Anyway, You're free to chose another M20e system for Foundry-VTT, that's more to your liking.<br> 
 > As an alternative, you're also free to raise your concerns (in a respective and constructive manner) over on the [Mage-Fr discord server](https://discord.gg/3CC876Z2). (you can also, in a lesser capacity, tag `Carter_DC#1097` on Foundry's own, on the french 'Fonderie' or on the League's).<br>
 > I might at some point create a specific channel for that if the need ever arise. <br>
 
@@ -26,7 +27,7 @@ Q : Can I use your code to make my own homebrew / other similar rpg system ?<br>
 > A : Well, licence says MIT, so you're free to do whatever with my code.<br>
 > If you're planning on implementing other WOD IPs, maybe just ask me (I might know a thing or two about how this system is coded ^^).<br>
 
-Q : Can I play Vampire\Werewolf 20th ed. with it ?
+Q : Can I play Vampire / Werewolf 20th ed. with it ?
 > A : Not at the moment, but I'm thinking about it.
 > (someone very nice gave me illegal copies of both rulebooks so I'm all set, thx again mate !).<br>
 
