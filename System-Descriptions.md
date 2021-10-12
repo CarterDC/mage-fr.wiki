@@ -10,6 +10,7 @@
 <br>
 * In a standalone configuration, the system creates system descriptions from the localization file pushed into an html template, using tags and css rules in order to display nicely.<br>
 * When a Compendium is present with the [right configuration](../wiki/Compendium-management#trait-descriptions) System Descriptions are extracted from the relevant JournalEntry.<br>
+* Theses templates are here for your convenience, but feel free to do something else entirely if you so choose (it's even stipulated in the 5th point of the default description if I'm not mistaken).<br>
 
 # BASIC
           [[/images/sysDesc_03.png|default System Description]]<br>
@@ -36,6 +37,8 @@
     </div>
 </div>
 ```
+* You can have multiple blocs of each class if you want to, usually multiple 'level-description', but there's no rule.<br>
+* Each class enforces a specific set of rules in the main .css file. If you disagree with some of theses rules, I welcome your suggestions rather than some sneaky override in your own module. But you're still free to override ahead anyway.<br>
 
 # ADVANCED
 
