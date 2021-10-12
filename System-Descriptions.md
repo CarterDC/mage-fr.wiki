@@ -1,7 +1,7 @@
 # GENERAL
 
 * System Descriptions are usually displayed in editor fields, they are a way to present relevant gameplay information, that players are not allowed to overwrite (they've got their own 'display Description' for that).<br>
-[[/images/sysDesc_01.png|classic sysDesc in attribute]]<br>
+          [[/images/sysDesc_01.png|classic sysDesc in attribute]]<br>
 * They are displayed when editing most Traits, sending them to the chat, or in Journal Entries if you got the relevant Compendium.
 * Their main purpose is to provide GameMasters with a clean and useful template to write their own descriptions (usually according to the rulebook).<br>
 * As the system is meant to be respectful of the [Dark Pack](https://www.worldofdarkness.com/dark-pack), these descriptions are written by yours truly, and, most of the time very generic (one description for all attributes, one for all talents, etc..).<br>
@@ -12,16 +12,16 @@
 * When a Compendium is present with the [right configuration](../wiki/Compendium-management#trait-descriptions) System Descriptions are extracted from the relevant JournalEntry.<br>
 
 # BASIC
-
+          [[/images/sysDesc_03.png|default System Description]]<br>
 
 
 # ADVANCED
 
 * Since the system only extracts the first systemDescription element from a Journal Entry, you can have multiple blocks an a pretty heavy JE, but only display the part you decide to put in first.<br>
-* Also the system implements it's own 'navigation' since anchors don't natively work in Foundry-VTT within a single JournalEntry. This allows for a systemDescription that acts as a summary with links to a later and longer anchor within the same JE (see spheres journals in mage-fr modules).<br>
-* Theses 'link' work within the Journal but also enable opening the right JE at the correct anchor when editing an attribute or sphere, for instance.<br>
+ℹ Also the system implements it's own 'navigation' since anchors don't natively work in Foundry-VTT within a single JournalEntry. This allows for a main systemDescription that acts as a summary with links to a later and longer anchor within the same JE (see spheres journals in mage-fr modules).<br>
+* Theses 'link' work within a Journal but also enable opening the right JE at the correct anchor from within an attribute or sphere sheet. They however don't allow cross journal nor cross compendium navigation.<br>
 * They're implemented as follows :<br>
 `<span class="auto-link" data-link="#1-1">Perception spatiale immédiate</span>`
 Any span element with class "auto-link" will be searched for a link property in it's dataset. This value must be prefixed with a `#` since it's meant to refer to an 'id' attribute (that's basic css selector).<br>
 * Then all you need is any element wih a matching id. In the case of the spheres effects I chose to use numbers, but it doesn't have to be.<br>
-[[/images/sysDesc_04.png|auto-link in sphere desc]]<br>
+          [[/images/sysDesc_04.png|auto-link in sphere desc]]<br>
