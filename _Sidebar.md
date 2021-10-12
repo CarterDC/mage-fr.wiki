@@ -7,7 +7,7 @@ Getting Started
 
 Base Knowledge
 * [Creating new Characters](../wiki/Base-Knowledge#creating-new-actors)<br>
-* [Character Sheet overview](../wiki/Character-sheet-overview)<br> - Soon™
+* [Character Sheet overview](../wiki/Character-sheet-overview)<br> - WIP
 * [Creating / Editing Items](../wiki/Base-Knowledge#creating-and-editing-items)<br> - Soon™
 * [Rolling the Dice](../wiki/Rolling-the-dice)<br> - Soon™
 
