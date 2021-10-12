@@ -3,7 +3,7 @@
 
 ## CREATION DIALOG
 When creating a new character (or actor), you'll be prompted for some imputs :<br>
-[[/images/actor_creation_01.png|Actor Creation]]<br>
+	 	 	 [[/images/actor_creation_01.png|Actor Creation]]<br>
 * The **name** of the new character (obviously otherwise Foundry won't create anything and even throw an error).<br>
 * The **actor type**, atm 3 options 'Mage Character', 'Mage NPC' and 'Sleeper NPC'.<br>
 Not much difference there. Mages have an extra 'Magick' tab, and NPCs lack the XP section as well as the 'creation mode' lock.<br>
