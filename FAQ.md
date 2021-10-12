@@ -26,7 +26,7 @@ Q : Can I use your code to make my own homebrew / other similar rpg system ?<br>
 > A : Well, licence says MIT, so you're free to do whatever with my code.<br>
 > If you're planning on implementing other WOD IPs, maybe just ask me (I might know a thing or two about how this system is coded ^^).<br>
 
-Q : Can I play Vampire\Werewolf 20th ed. with it ?
+Q : Can I play Vampire / Werewolf 20th ed. with it ?
 > A : Not at the moment, but I'm thinking about it.
 > (someone very nice gave me illegal copies of both rulebooks so I'm all set, thx again mate !).<br>
 
