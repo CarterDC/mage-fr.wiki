@@ -1,6 +1,7 @@
 # GENERAL
 
 * System Descriptions are usually displayed in editor fields, they are a way to present relevant gameplay information, that players are not allowed to overwrite (they've got their own 'display Description' for that).<br>
+[[/images/sysDesc_01.png|classic sysDesc in attribute]]<br>
 
 * Character's own Traits ( mostly attributes and spheres ) aren't Items, as such, they don't have to store complex descriptions, instead, they can use either system-generated descriptions or even journal entries (usually stored in a compendium).
 * On the other hand, Items like abilities, backgrounds, etc... are unique and could not easily refer to a single description. That's why they are created with a default system description that can then, be edited individually.
