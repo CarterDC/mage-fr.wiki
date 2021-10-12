@@ -1,5 +1,7 @@
 # GENERAL
 
+ℹ Most of the time they're just glorified placeholders for a useful but lonely page number (these page numbers are real life savers though, don't discard them too quickly).<br>
+<br>
 * System Descriptions are usually displayed in editor fields, they are a way to present relevant gameplay information, that players are not allowed to overwrite (they've got their own 'display Description' for that).<br>
           [[/images/sysDesc_01.png|classic sysDesc in attribute]]<br>
 * They are displayed when editing most Traits, sending them to the chat, or in Journal Entries if you got the relevant Compendium.
