@@ -13,7 +13,7 @@ Base Knowledge
 
 Advanced Knowledge
 * [Localization](../wiki/Localization)<br>
-* [System Settings](../wiki/System-settings)<br>&nbsp;-&nbsp;Soon™
+* [System Settings](../wiki/System-settings)<br> - Soon™
 * [Traits and Stats](../wiki/Traits-and-stats)<br> - Soon™
 * [Base Items](../wiki/Base-items)<br> - Soon™
 * [Rollable Items](../wiki/Rollable-items)<br> - Soon™
