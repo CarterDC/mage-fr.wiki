@@ -11,7 +11,7 @@
 ℹ The reason why these descriptions are the way they are is a bit complicated and partly involves why actors have some innate Traits like attributes and spehres when some other Traits are Items (abilities, backgrounds etc..). So I won't go into much detail about the why and will instead focus on the how.<br>
 <br>
 * In a standalone configuration, the system creates system descriptions from the localization file pushed into an html template, using tags and css rules in order to display nicely.<br>
-* When a Compendium is present with the [right configuration](../wiki/Compendium-management#trait-descriptions) System Descriptions are extracted from the relevant JournalEntry.<br>
+* When a Compendium is present with the [ right configuration ](../wiki/Compendium-management#trait-descriptions), systemDescriptions are extracted from the relevant JournalEntry.<br>
 * Theses templates are here for your convenience, but feel free to do something else entirely if you so choose (it's even stipulated in the 5th point of the default description if I'm not mistaken).<br>
 
 # BASIC
