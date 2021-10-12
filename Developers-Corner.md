@@ -2,12 +2,14 @@
 
 So you came to this dreaded place after all, I sorry for you.<br>
 I guess a disclaimer is needed at this point :<br>
-* I am in no way a professional developer, merely an enlightened amateur.<br>
+* I am in no way a professional programmer, merely an enlightened amateur.<br>
 * I started JavaScript, HTML and CSS along with FoundryVTT back in april 21.<br>
 * Though this system has seen multiple iterations at this point, some code still remains from my difficult beginnings.<br>
 * Not all files and functions are properly commented at this point (more should be in the near future).<br>
+* Hell,some comments actually describe a previous version of the function that doesn't even use the same parameters anymore !!.<br>
 * My way of coding might not be up to your personal standards (but then again, where is **your** mage 20th system for FoundryVTT ?).<br> 
 * I should also note at this point that, while the whole code is licensed under MIT's and anyone is free to use portions or totality of it, it'll still be **bad manners** (perfectly legal though) to rip-off my work and release some half-assed version of like 'Vampire 20th' without me even knowing about it.<br>
+* Yeah, programmers are both overconfident, egotistic and insecure at the same time, and you still wonder why they're such assholes ?<br>
 
 # BASIC
 
