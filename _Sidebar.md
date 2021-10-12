@@ -12,6 +12,7 @@ Base Knowledge
 * [Rolling the Dice](../wiki/Rolling-the-dice)<br> - Soon™
 
 Advanced Knowledge
+* [Localization](../wiki/Localization)<br> - Soon™
 * [System Settings](../wiki/System-settings)<br> - Soon™
 * [Traits and Stats](../wiki/Traits-and-stats)<br> - Soon™
 * [Base Items](../wiki/Base-items)<br> - Soon™
