@@ -6,12 +6,13 @@ Getting Started
 * [Quick start](../wiki/Quick-start)<br>
 
 Base Knowledge
-* [Creating new Characters](../wiki/Base-Knowledge#creating-new-actors)<br> - Soon™
+* [Creating new Characters](../wiki/Base-Knowledge#creating-new-actors)<br>
 * [Character Sheet overview](../wiki/Character-sheet-overview)<br> - Soon™
 * [Creating / Editing Items](../wiki/Base-Knowledge#creating-and-editing-items)<br> - Soon™
 * [Rolling the Dice](../wiki/Rolling-the-dice)<br> - Soon™
 
 Advanced Knowledge
+* [Localization](../wiki/Localization)<br>
 * [System Settings](../wiki/System-settings)<br> - Soon™
 * [Traits and Stats](../wiki/Traits-and-stats)<br> - Soon™
 * [Base Items](../wiki/Base-items)<br> - Soon™
@@ -21,5 +22,5 @@ Advanced Knowledge
 
 Virtual Adepts
 * [System Descriptions](../wiki/System-descriptions)<br> - Soon™
-* [Compendium Management](../wiki/Compendium-management)<br> - Soon™
+* [Compendium Management](../wiki/Compendium-management)<br>
 * [Developers Corner](../wiki/Developers-corner)<br>
