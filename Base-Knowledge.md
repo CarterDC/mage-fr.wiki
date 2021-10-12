@@ -1,4 +1,4 @@
 
-# Creating new Actors
+# CREATING NEW ACTORS
 
-# Creating and editing Items
+# CREATING AND EDITING ITEMS
