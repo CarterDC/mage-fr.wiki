@@ -1,17 +1,21 @@
 _This article is focused on Mage-Fr specific compendium modules, there is no article regarding other modules or compatibility with other modules._
- 
+
+**TODO : Link to module repo when it's up ! **<br>
 # GENERAL
 
-* Though the Mage-Fr system can fully be used in a standalone configuration, it's still meant to take full advantage of compendium modules.<br>
-* Basic idea behind this design decision is to have a lightweight and easy to maintain system and still provide some non-copyright-infringing-localized compendiums inside separate modules.<br>
-* As a result anyone can publish a localized compendium and people are also free to enhance their own version with whatever copyrighted material they wish for their personal use.<br>
-
-* Base compendiums are meant to evolve with new item type, journals an even actors at some point.<br>
-* Modules can also enrich the system by providing some css rules of their own (especially in order to take advantage of the paradigm system). 
-
-
- 
+* Though the Mage-Fr System can fully be used in a standalone configuration, it's still meant to take full advantage of Compendium Modules.<br>
+* Basic idea behind this design decision is to have a lightweight and easy to maintain System and still provide some `non-copyright-infringing-localized-compendiums` inside separate modules.<br>
+* As a result anyone can publish a localized compendium and people are also free to enhance their own version with whatever copyrighted material they wish for their personal use, without their work being overwritten by a later system update<br>
+* Base compendiums are meant to evolve with new item types, journals an even actors at some point.<br>
+* Modules can also enrich the system by providing some css rules of their own (especially in order to take advantage of the paradigm system).<br> 
 
 # BASE
+
+## LEGALITY
+I understand that it's easier to create a new module of compendiums by just **copying and editing** the original ones (either fr or en). Bare in mind that if you were to **add copyrighted material and distribute your work**, I'll just appreciate that my name not be mentioned as an author. That all, what you do with your module is none of my concern besides that point.<br>
+
+## COMPATIBILITY 
+Be mindful that, until the system goes V1, there might still be** breaking changes** to the template, either actor or item wise. Rushing to make your own Compendium Module might not be so wise if half of your material is not compatible 2 months down the road. 
+
 
 # ADVANCED
