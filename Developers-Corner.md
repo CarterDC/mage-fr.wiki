@@ -32,6 +32,7 @@ An object is created in the main, that links an itemType to a specific Class, in
   };
 ```
 Then in the constructor for the base type (the one officially declared as the `documentClass`), When we **first** get in the constructor, as defined by the absence of the `isExtendedClass` flag in the 'context' parameter, we check if the particular type is associated with a specific class.<br>
+If needed, a new instance is then created with the desired class, and the flag set to true. The constructor for the new class will, in turn, call it's `super(data, context);`, thus coming back here, with a `isExtendedClass` true and resuming the end of the base constructor with the default behavior.<br>
 ```js
   constructor(data, context) {
     if (data.type in CONFIG.Item.documentClasses && !context?.isExtendedClass) {
@@ -43,11 +44,8 @@ Then in the constructor for the base type (the one officially declared as the `d
   }
 ```
 
-
-
-
 ## Traits and Stats
-
+TODO : write that ! 
 
 
 # ADVANCED
