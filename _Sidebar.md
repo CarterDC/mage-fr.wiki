@@ -22,5 +22,5 @@ Advanced Knowledge
 
 Virtual Adepts
 * [System Descriptions](../wiki/System-descriptions)<br> - Soon™
-* [Compendium Management](../wiki/Compendium-management)<br> - Soon™
+* [Compendium Management](../wiki/Compendium-management)<br>
 * [Developers Corner](../wiki/Developers-corner)<br>
