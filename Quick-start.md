@@ -1,3 +1,5 @@
+Todo : images !!! 
+
 ## Too Long Didn't Read
 
 1. To input values in your character sheet, just hover a category title with your mouse to toggle the `edition mode`, or randomly right click on things, you might get lucky.
