@@ -1,21 +1,4 @@
 
 # Creating new Actors
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-# Other Stuff
-
+# Creating and editing Items
