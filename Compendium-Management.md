@@ -15,7 +15,11 @@ _This article is focused on Mage-Fr specific compendium modules, there is no art
 I understand that it's easier to create a new module of compendiums by just **copying and editing** the original ones (either fr or en). Bare in mind that if you were to **add copyrighted material and distribute your work**, I'll just appreciate that my name not be mentioned as an author. That all, what you do with your module is none of my concern besides that point.<br>
 
 ## COMPATIBILITY 
-Be mindful that, until the system goes V1, there might still be** breaking changes** to the template, either actor or item wise. Rushing to make your own Compendium Module might not be so wise if half of your material is not compatible 2 months down the road. 
+⚠ Be mindful that, until the system goes V1, there might still be some ** breaking changes** to the template, either actor or item wise. Rushing to make your own Compendium Module might not be so wise if half of your material is not compatible 2 months down the road.<br>
+⚠ In order for the system to correctly make use of your own compendiums (especially descriptions and base abilities) some requirements are needed ( see [advanced section](#advanced) for that).
+
+## COLLABORATION 
+I'll gladly provide help if you need to, in order to create your own version of the default Compendium Modules.<br>
 
 
 # ADVANCED
