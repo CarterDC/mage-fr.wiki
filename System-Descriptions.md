@@ -10,8 +10,7 @@
 * As the system is meant to be respectful of the [Dark Pack](https://www.worldofdarkness.com/dark-pack), these descriptions are written by yours truly, and, most of the time very generic (one description for all attributes, one for all talents, etc..).<br>
 <br>
 ℹ The reason why these descriptions are the way they are is a bit complicated and partly involves why actors have some innate Traits like attributes and spehres when some other Traits are Items (abilities, backgrounds etc..). So I won't go into much detail about the why and will instead focus on the how.<br>
-
-
+&nbsp;<br>
 
 * In a standalone configuration, the system creates system descriptions from the localization file pushed into an html template, using tags and css rules in order to display nicely.<br>
 * When a Compendium is present with the [right configuration](../wiki/Compendium-management#trait-descriptions), systemDescriptions are extracted from the relevant JournalEntry.<br>
