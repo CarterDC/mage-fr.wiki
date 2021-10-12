@@ -18,7 +18,7 @@ Advanced Knowledge
 * [Base Items](../wiki/Base-items)<br> - Soon™
 * [Rollable Items](../wiki/Rollable-items)<br> - Soon™
 * [Paradigm Item](../wiki/Paradigm-item)<br> - Soon™
-* [Active Effects](../wiki/Active-effects)<br> - Soon™
+* [Active Effects](../wiki/Active-effects)<br>
 
 Virtual Adepts
 * [System Descriptions](../wiki/System-descriptions)<br> - Soon™
