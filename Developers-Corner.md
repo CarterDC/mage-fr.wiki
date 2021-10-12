@@ -28,8 +28,9 @@ An object is created in the main, that links an itemType to a specific Class, in
     "paradigm": M20eParadigmItem,
     "rote": M20eRoteItem,
     "weapon": M20eRollableItem
-  };```
-Then in the constructor for the base type (the one officially declared as the `documentClass`), we check if the particular type is associated with a specific class.<br>
+  };
+```
+Then in the constructor for the base type (the one officially declared as the `documentClass`), When we **first** get in the constructor, as defined by the absence of the `isExtendedClass` flag in the 'context' parameter, we check if the particular type is associated with a specific class.<br>
 ```js
   constructor(data, context) {
     if (data.type in CONFIG.Item.documentClasses && !context?.isExtendedClass) {
@@ -38,7 +39,8 @@ Then in the constructor for the base type (the one officially declared as the `d
     }
     //default behavior, just call super and do all the default Item inits.
     super(data, context);
-  }```
+  }
+```
 
 
 
