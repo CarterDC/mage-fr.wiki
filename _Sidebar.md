@@ -21,6 +21,6 @@ Advanced Knowledge
 * [Active Effects](../wiki/Active-effects)<br>
 
 Virtual Adepts
-* [System Descriptions](../wiki/System-descriptions)<br> - Soon™
+* [System Descriptions](../wiki/System-descriptions)<br>
 * [Compendium Management](../wiki/Compendium-management)<br>
 * [Developers Corner](../wiki/Developers-corner)<br>
