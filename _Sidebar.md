@@ -1,7 +1,4 @@
-**WIP - use 'Pages' in the meantime**
 [[/images/prime.png|Mage-Fr]]<br>
-
-***
 [Home](../wiki/Home)<br>
 Getting Started
 * [Disclaimer](../wiki/Disclaimer)<br>
