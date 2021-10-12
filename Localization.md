@@ -3,6 +3,8 @@
 ⚠ Item names are used as `keys` for the Trait/Dice system. As such, if you created some actors with default abilities in a particular language, they won't be compatible if you ever change language.<br>
 ie : If you used the English localization while creating a new actor, your 'brawl' talent will be named, well, 'brawl', and will be compatible with items referencing that particular [Trait](../wiki/Traits-and-stats) and it'll also appear as such in the GM panel(Soon™). But if you switch to French later on, all new actors will have their brawl ability named 'Baguarre' and as far as the system automation is concerned, **theses are not one and the same** !<br>
 ℹ Long story short, if you ever switch languages, **automation will not be backwards compatible** and you'll be in pain when asking 2 player to do the same throw when they actually have differently named abilities.<br>
+Basically you don't want to see this monstrosity : <br>
+[[/images/localization_01.png|localization gone bad]]<br>
 
 * Besides this frightening first point, Mage-Fr as it's name implies comes with a **built-in localization** for the **French** language, but also for the **English** one. Neither of these are without typos nor are they exempt of basic syntactic, orthographic or grammar mistakes.<br>
 
