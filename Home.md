@@ -12,7 +12,7 @@ Welcome to the wiki for Mage-Fr, have a look around.
 You might want to start your readings with the [Disclaimer](../wiki/Disclaimer) and the [FAQ](../wiki/FAQ).<br>
 Or maybe you'd just like to [get started already](../wiki/Quick-start)<br>
 
-## ⚠ This is still an alpha version for testing purposes only! 
+## ⚠ This is still **a beta release** for testing purposes only! 
 ## ⚠ Do not use for game sessions unless your ready to lose / redo your world / actors / items with each new update ! 
 ## ⚠ No migration script will be implemented until V1 !
 
