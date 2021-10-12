@@ -50,7 +50,7 @@ TODO : write that !
 
 # ADVANCED
 
-Some core functions of Foundry are overridden plain and simple in this module. In the near future I'll most likely use a libwrapper stub in order to lessen some compatibility issues with random modules.<br>
+Some core functions of Foundry are overridden plain and simple in this System. In the near future I'll most likely use a libwrapper stub in order to lessen some compatibility issues with random modules.<br>
 This includes but not limited to : <br>
 * `CompendiumCollection.prototype.constructor.INDEX_FIELDS`<br>
 * `CompendiumCollection.prototype.indexDocument()`<br>
