@@ -8,7 +8,8 @@ todo : either resize image or have an animated gif instead !
 * From the original sheet, they also inherited the infamous Diablo font (I do know that 20th anniversary edition use Abbess font, but there's a twist to this whole story at some point if you wait till the Paradigm Item).<br>
 * As a bonus, they also have no borders inside borders inside double borders inside 3D borders inside a border (I may have forgotten one border down the line, sry).<br>
 
-ℹ I do realize that accessibility is an issue for some people (I'm getting pretty old and impaired myself), and have thought about scalability, but as it tuns out, Foundry-VTT allows for graphical scaling in most browsers (ctrl +/- might not work depending on the element that's focused, but setting the zoom factor for the whole page should do the trick). It's not pretty, but it works well, and as a matter of facts it's also useful the other way around (zooming out), since the sheet is still quite big for some people, especially in 1080p.) <br>
+ℹ I do realize that accessibility is an issue for some people (I'm getting pretty old and impaired myself), and have thought about scalability, but as it tuns out, Foundry-VTT allows for graphical scaling in most browsers (ctrl +/- might not work depending on the element that's focused, but setting the zoom factor for the whole page should do the trick). It's not pretty, but it works well, and as a matter of facts it's also useful the other way around (zooming out), since the sheet is still quite big for some people, especially in 1080p).<br>
+
           [[/images/actor_sheet_01.png|Actor Sheet Fr]]<br>
 ## FUNCTIONALITY 
 * The sheet is definitely not keyboard friendly (mostly because I didn't know how to manage that in the beginning of this project). So usage of the mouse is necessary.<br>
