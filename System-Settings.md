@@ -1,4 +1,25 @@
-wip
+# GENERAL
+
+* The system offers some more or less useful settings in order to modify it's default behavior.<br>
+* They can be accessed similarly to other systems through the 'Configure Settings' side panel.<br>
+
+# BASIC 
+
+* Beside the 2 community buttons, there are a number of pretty explanatory system settings (each has a hint explaining in detail what it's meant to do), so let's go over them in even more detail!<br>
+
+## BASE DIFFICULTY FOR DICE THROWS
+Set to 6 by default, it's currently the only way to set the base difficulty for all dice rolls. If not otherwise overridden by a Throw option (TODO: insert link to dice rolls) this value will be used for all quick-rolls (TODO : link to quick rolls).<br>
+* In order to count as a success, a die must roll a value superior or equal to this base difficulty.<br>
+
+## UNTRAINED ABILITIES PENALTY
+Set to `01X` by default, it's a string coding for the difficulty penalty of the 3 ability types when 'untrained' (having a value of 0).<br>
+* Default Mage 20th edition rules states that untrained Talent should have no malus, untrained Skills a penalty of 1 and untrained Knowledges should be downright forbidden.<br>
+* As a GameMaster you might not agree with that and decide your own penalties. First digit codes for the Talents penalty, second digit for the Skills and third digit codes for the Knowledges. Additionally, Using an alphabetical character in lieu of a numerical one renders the throw impossible (I'm using an X for convenience but might as well be a 'w', '@' or 'ö' that it would behave the same way).<br>
+* If you're pretty lenient about untrained abilities you might just go with a `000` string. Or you might want a more punishing penalty while allowing untrained Knowledges with a `123` (that's actually my preferred setting, but it's downright 'illegal')<br>.
+
+## SPECIALTY THROWS
+
+ 
 ```js
   /**
    * Display button to open a link to Mage-fr discord server
