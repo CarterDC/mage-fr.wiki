@@ -5,7 +5,7 @@ todo : either resize image or have an animated gif instead !
 
 * However they are mostly meant to have a small footprint. Not much distractions, outside of resources, they have 1 highlight color and that's it. They are rather minimalist and most of all they are as small as reasonably possible 500x700 px (I daily drive in 1440p so that's pretty small for my old ass eyes ^^).<br>
 * They use the classic pen and paper 5 oval bullets display for most Traits. And also keep the standard PnP sheet layout for attributes, abilities and spheres.<br>
-* From the original sheet, they also inherited the infamous Diablo font (I do know that 20th anniversary edition use Abbess font, but there's a twist to this whole story at some point if you wait till the Paradigm Item).<br>
+* From the original sheet, they also inherited the infamous Exocet (Diablo) font (I do know that 20th anniversary edition use Abbess font, but there's a twist to this whole story at some point if you wait till the Paradigm Item).<br>
 * As a bonus, they also have no borders inside borders inside double borders inside 3D borders inside a border (I may have forgotten one border down the line, sry).<br>
 
 ℹ I do realize that accessibility is an issue for some people (I'm getting pretty old and impaired myself), and have thought about scalability, but as it tuns out, Foundry-VTT allows for graphical scaling in most browsers (ctrl +/- might not work depending on the element that's focused, but setting the zoom factor for the whole page should do the trick). It's not pretty, but it works well, and as a matter of facts it's also useful the other way around (zooming out), since the sheet is still quite big for some people, especially in 1080p).<br>
