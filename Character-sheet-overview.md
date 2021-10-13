@@ -1,5 +1,7 @@
 todo : either resize image or have an animated gif instead !
 # GENERAL
+
+          [[/images/miniature.png|Actor Sheet Fr]]<br>
 ## DESIGN
 * Mage-Fr's Actor Sheets are not meant to be pretty, they are meant to be pretty plain by choice. Their design is fairly classic amongst Foundry-VTT systems : pretty much the default Foundry navigation tabs, default parchment background, default main font, main color is also pretty similar to foundry's own. And their base layout is also fairly standard for Foundry-VTT, header with picture name and resources, navigation tabs, and body section with stats in columns and rows (yeah originality!).<br>
 
