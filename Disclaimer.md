@@ -24,7 +24,7 @@
 * Mage-Fr is a system for [Foundry VTT](https://foundryvtt.com/).<br>
 * It's main purpose is to provide **character sheet** support for **Mage The Ascension 20th anniversary edition**.<br>
 * It aims at staying compliant with the [Dark Pack](https://www.worldofdarkness.com/dark-pack) agreement while still offering a playable experience.<br>
-* It's meant to be pretty easy and straight forward while playing (as much as Mage can be).<br>
+* It's meant to be pretty easy (as much as Mage can be) and straight forward while playing. Setup is another story entirely.<br>
 * It offers a fair level of automation, however, most of it is either optional (see system settings) or user activated (context menus and various buttons).<br>
 * It tries not to enforce many rules, usually just presenting standard values and cues as a default/suggestion, while letting the user choose his own parameters should he prefer.<br>
 * In addition to Foundry-VTT's base content, it adds some more free to use/distribute icons, and some original images/assets.<br>
