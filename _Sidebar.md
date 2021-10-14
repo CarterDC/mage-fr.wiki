@@ -5,7 +5,7 @@ Getting Started
 * [FAQ](../wiki/FAQ)<br>
 * [Quick start](../wiki/Quick-start)<br>
 
-Base Knowledge
+Basic Knowledge
 * [Creating new Characters](../wiki/Base-Knowledge#creating-new-actors)<br>
 * [Character Sheet overview](../wiki/Character-sheet-overview)<br> - WIP
 * [Creating / Editing Items](../wiki/Base-Knowledge#creating-and-editing-items)<br> - Soon™
