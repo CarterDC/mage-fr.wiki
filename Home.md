@@ -13,7 +13,7 @@ Or maybe you'd just like to [get started already](../wiki/Quick-start)<br>
 
 ## ⚠ This is still **a beta release** for testing purposes only! 
 ## ⚠ Do not use for game sessions unless your ready to lose / redo your world / actors / items with each new update ! 
-## ⚠ No migration script will be implemented until V1 !
+## ⚠ No migration script will be implemented until V1 (that's 2022) !
 
 It's most likely that this wiki will not be kept up to date, but it should still provide some solid knowledge.<br>
 It might also be chock full of typos and other weirdly french phrasings.<br>
