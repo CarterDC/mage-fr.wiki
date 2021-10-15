@@ -18,8 +18,8 @@ Additional success obtained in this manner are displayed in the chatMessage with
 
 ## ROLL COMMANDS
 Vanilla rolls and roll commands still works the same and with their default output (chatMessage).<br>
-However, you can also use commands to get M20eRolls (they're the nice ones). You can use the commands `\mr` or `\mroll` with classic FoundryVTT formulas.<br>
-⚠ Any mroll done via the chat is considered as 'botchable'. There's not inline parameter to allow for having a negative result not being considered a critical failure. Dice Panel does offer that option though.<br>
+However, you can also use commands to get 'M20eRolls' (they're the nicely displayed ones). You can use the commands `/mr` or `/mroll` with classic FoundryVTT formulas.<br>
+⚠ Any `mroll` done via the chat is considered as 'botchable'. There's not inline parameter to allow for having a negative result not being considered a critical failure. Dice Panel does offer that option though.<br>
 Roll formulas usually used within the system are constructed thusly : <br>
 `/mr 5d10cs>=6df=1` : rolls 5 d10, counts as a success any die that score 6 or higher, and deduct failures for rolling a 1.<br>
 `/mroll 4d10xs=10cs>5df=1` : rolls 4 d10, add an additional success for rolling a natural 10, counts as a success any die that score 6 or higher, and deduct failures for rolling a 1.<br>
