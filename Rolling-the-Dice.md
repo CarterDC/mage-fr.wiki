@@ -13,6 +13,7 @@ Results are still accurate, using the 20th edition rule `1D10 + Dext + Wits`, an
 ## CUSTOM XS MODIFIER
 Mage-Fr also brings a custom `xs` dice modifier that can be used in roll formulas. A bit like the 'xo' modifier in that it 'explodes' on a given score, it doesn't however roll another dice (at the risk of getting a 1 for instance), instead it adds a dice of the same type (that's d10 for us) with the highest possible value, so that it should be considered a success (at least with our WOD way of rolling dice).<br>
 Such a modifier is automatically added to the roll formulas for **specialty rolls**, and might be used for rote rolls as well (according to [your own settings](../wiki/System-settings).<br>
+* Please note that when using such a modifier in a formula, that it should always be placed before the 'cs' (count success), that's obvious but still, I failed that one on occasion ^^.
 
 Additional success obtained in this manner are displayed in the chatMessage with an "S" inside a corresponding dice shape, and the system has also been made compatible with DiceSoNice (details on how to achieve this are not pretty), so that Success dice are rolled along the rest of the dice. (also enabling using custom DsN feature, like effects, on theses dice ^^).<br>
 
