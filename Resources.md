@@ -1,3 +1,5 @@
+TODO : make that part of character sheet page. also add gifs.
+
 ## BASE RESOURCES
 
 [[/images/resources_01.png|Resources]]<br>
