@@ -21,6 +21,7 @@ Advanced Knowledge
 * [Active Effects](../wiki/Active-effects)<br>
 
 Virtual Adepts
+* [Volunteering](../wiki/Volunteering)<br>
 * [System Descriptions](../wiki/System-descriptions)<br>
 * [Compendium Management](../wiki/Compendium-management)<br>
 * [Developers Corner](../wiki/Developers-corner)<br>
