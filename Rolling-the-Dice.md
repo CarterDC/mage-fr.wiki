@@ -2,7 +2,7 @@ WIP
 # GENERAL
 ⚠ Mages are inherently rule breakers, that's pretty much the whole point. As such, lots of rolls are 'allowed' in this System, that wouldn't make sense in the Good Book. Rolling dice without hard-coded rules still serves as a good indicator that can allow a GameMaster to take an educated decision.<br>
 When my GM asks me to roll Wits + Avatar, this might not be by the book, but how cares, he obviously needs that information and the system allows for it, so roll with it!<br>
-Rolling for 'Jean-Mich' `●●●` , a dealer in your contact list in order to see if he's even gonna pick up the phone, might not be ok to you or your GameMaster, in which case, just don't do it ^^. But you could add charisma to the roll to see if he's gonna cut you a deal on that sweet sweet...<br>
+Rolling for 'Jean-Mich' `●●●` , a dealer in your contact list in order to see if he's even gonna pick up the phone, might not be ok to you or your GameMaster, in which case, just don't do it ^^. But you could add 'Charisma' to the roll to see if he's gonna cut you a deal on that sweet sweet...<br>
   
 ℹ As a result you can have up to 9 indiscriminate [Stats](../wiki/Traits-and-stats) in a single roll, that includes **everything that has a bullet displayed value**.<br>
 
