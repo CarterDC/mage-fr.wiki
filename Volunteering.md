@@ -9,8 +9,8 @@ Help in the form of bug reports on the discord is much appreciated. As well as p
 Be assured I'm already mindful of lots of issues / points that could be bettered, and have already explored many alternatives for pretty much every aspect of this System.<br>
 **This doesn't mean I choose wisely**.<br>
 
-* So yeah, first form of volunteering is basically just giving your opinion on anything. This doesn't imply I'm gonna act on it, either immediately nor ever for that matters. But your point would most likely have been duly noted and taken into consideration.<br>
-* In any case, I'm obviously the one that has final say regarding the System and it's modules. This project is not a democracy and, as much as you might wish things were done your way instead of someone else's, that's too bad (You should have started coding your own System like 6 month ago).<br>
+* So yeah, **first form of volunteering is basically just giving your opinion on anything**. This doesn't imply I'm gonna act on it, either immediately nor ever for that matters. But your point would most likely have been **duly noted and taken into consideration**.<br>
+* In any case, I'm obviously the one that has final say regarding the System and the modules I provide. This project is not a democracy and, as much as you might wish things were done your way instead of someone else's, that's too bad (You should have started coding your own System like 6 month ago^^).<br>
 * There are however many matters I don't have a strong opinion on, and just choose one of multiple options at the time. Theses are points I'd like, at some point, to have the opinion of actual users of the System. If I ever get a decent community of users, I might start asking questions whether someone's actually raised the point or not.<br> 
 * Also, as it turns out, I don't have much talent for all things graphical, but maybe you'd have some to spare ^^.<br>
 
@@ -25,5 +25,6 @@ Be assured I'm already mindful of lots of issues / points that could be bettered
 * Adding new ideas to this list of volunteer tasks.<br>
 
 # ADVANCED
-I don't need help with coding. First of all that's insulting, and secondly, it would suck all the fun out of it for me anyway.<br>
-That being said, feel free to raise issues regarding the coding, if you feel like it would better something (lots of things could be bettered regarding css rules for instance, since I'm not super invested in that area).<br>
+I don't need help with coding. Mostly because it would suck all the fun out of it for me.<br>
+That being said, feel free to raise issues regarding the coding, if you feel like it would better something, if there is an industry standard that I don't know about (I actually don't know of any) or if there could be a more performant approach to certain issues.<br>
+Lots of things could be bettered regarding css rules for instance, since I'm not super invested in that area.<br>
