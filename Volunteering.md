@@ -1,6 +1,6 @@
 WIP
 # GENERAL
-⚠ Be mindful that the current state of the System is clearly not definitive. It's still in beta and lots of features are still in prototype phase, or even just proofs of concept at this point (for instance, atm, weapons are not really 'weapons' but just a random rollable item).
+⚠ Be mindful that the current state of the System is clearly not definitive. It's still in beta and lots of features are still in prototype phase, or even just proofs of concept at this point (for instance, atm, weapons are not really 'weapons' but just a random rollable item). Lots of features are just barely planned (you should see my Trello board^^), some for V1, some for a possible later release.<br> 
 
 There's always a lot to do. More still, since I'm also trying to maintain 2 modules full of compendiums. So help is always welcome.<br>
 Not any help though.<br>
