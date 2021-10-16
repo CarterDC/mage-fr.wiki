@@ -33,7 +33,8 @@ If however you want to batch rename, or apply the same 'paradigm' to different c
 
 css class override,
 sheetlogo + opacity (context menu to remove),
-alternate description suffix.
+
 
 # ADVANCED
-details about the lexicon usage.
+-> details about the lexicon usage.
+-> details about alternate desc suffix
