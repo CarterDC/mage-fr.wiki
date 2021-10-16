@@ -1,3 +1,4 @@
+WIP
 # GENERAL
 ⚠ Mages are inherently rule breakers, that's pretty much the whole point. As such, lots of rolls are 'allowed' in this System, that wouldn't make sense in the Good Book. Rolling dice without hard-coded rules still serves as a good indicator that can allow a GameMaster to take an educated decision.<br>
 When my GM asks me to roll Wits + Avatar, this might not be by the book, but how cares, he obviously needs that information and the system allows for it, so roll with it!<br>
