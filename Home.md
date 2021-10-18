@@ -19,3 +19,9 @@ It's most likely that this wiki will not be kept up to date, but it should still
 It might also be chock full of typos and other weirdly french phrasings.<br>
 
 ℹ Is a section of this wiki in dire need of more detailed explanations or is it missing entirely ? [Hit me on discord](https://discord.gg/3CC876Z2) to let me know, I might even get to it at some point ! 
+
+***
+If you ever get to here, you might want to know there's a 2 hours long video overview of the whole system. It's very painful to watch  
+but it was even harder to stream in the first place. 
+https://www.twitch.tv/videos/1180430905
+There might be other video at some point with less mumbling and a quicker pace ^^.
