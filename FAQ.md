@@ -13,7 +13,7 @@ Q : That's not in the book !<br>
 Q : It does not enforce/allow some rule/concept from the book !<br>
 > A : These aren't questions.<br>
 > Anyway, You're free to chose another M20e system for Foundry-VTT, that's more to your liking.<br> 
-> As an alternative, you're also free to raise your concerns (in a respective and constructive manner) over on the [Mage-Fr discord server](https://discord.gg/3CC876Z2). (you can also, in a lesser capacity, tag `Carter_DC#1097` on Foundry's own, on the french 'Fonderie' or on the League's).<br>
+> As an alternative, you're also free to raise your concerns (in a respective and constructive manner) over on the [Mage-Fr discord server](https://discord.gg/er4TUtV). (you can also, in a lesser capacity, tag `Carter_DC#1097` on Foundry's own, on the french 'Fonderie' or on the League's).<br>
 > I might at some point create a specific channel for that if the need ever arise. <br>
 
 Q : Why does that particular feature of the system works that way ?<br>
