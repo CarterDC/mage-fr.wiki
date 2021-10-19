@@ -3,7 +3,7 @@
 > My main focus was to be able to have my old RL character sheet from way back in the mid 2000s.<br>
 > The result is basically **what I want from a Mage system** from a Player's perspective as well as, nowadays, a GM's perspective too.<br>
 > Development started mid April 2021 with no prior knowledge of either Foundry VTT nor JavaScript/CSS/HTML ; and a very basic knowledge of the Mage first to third editions rules.<br>
-> Some old code/concepts still remain from that 'trial' period, some for the better some for the worst. In any case, if you're interested, this journey is chronicled (in french), with screenshots dating back April, on the [Mage-Fr discord server](https://discord.gg/3CC876Z2).<br>
+> Some old code/concepts still remain from that 'trial' period, some for the better some for the worst. In any case, if you're interested, this journey is chronicled (in french), with screenshots dating back April, on the [Mage-Fr discord server](https://discord.gg/er4TUtV).<br>
 > 
 > At this point I just had tried 2 Mage/WOD related systems in order to run my online campaign and none of them were suited to my needs.<br>
 > From Vampire 5e, I learned how to display bullets (who knew `border-radius: 50%;` was a thing, right ?).<br>
