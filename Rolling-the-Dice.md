@@ -24,6 +24,11 @@ Rolling for 'Jean-Mich' `●●●` , a dealer in your contact list in order to 
 ⚠ In the current release state, the special case of `Initiative` is barely implemented. Only way to have an init throw at this point is to get your actor into combat (see [Foundry-VTT encounter system](https://foundryvtt.com/article/combat/)) and have it roll it's initiative (or do an init roll for all combatants at the same time). <br>
 Results are still accurate, using the 20th edition rule `1D10 + Dext + Wits`, and also takes into account modifiers to theses attributes (Active Effects). Still, the system doesn't yet allow for tie breakers based on theses attributes, nor does it displays the roll result in a prettier (custom) manner than vanilla Foundry. Theses features are still planned for V1 release, though.<br>
 
+## DICE SO NICE INTEGRATION
+This system takes full advantage of DiceSoNice features, and since Success Die are a separate kind of dice (the extra success that are awarded when rolling a natural 10 while using a specialty for instance), you can even add special effects to them separately in the DiceSoNice settings. (I like the particles effects but that's a personal choice ^^).<br>
+Since they always roll a 10 (when using a specialty roll, not when `/r 4ds` obviously), you can add a special touch with this configuration : <br>
+
+
 ## CUSTOM XS MODIFIER
 Mage-Fr also brings a custom `xs` dice modifier that can be used in roll formulas. A bit like the 'xo' modifier in that it 'explodes' on a given score, it doesn't however roll another dice (at the risk of getting a 1 for instance), instead it adds a dice of the same type (that's d10 for us) with the highest possible value, so that it should be considered a success (at least with our WOD way of rolling dice).<br>
 Such a modifier is automatically added to the roll formulas for **specialty rolls**, and might be used for rote rolls as well (according to [your own settings](../wiki/System-settings).<br>
