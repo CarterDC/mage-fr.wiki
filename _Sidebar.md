@@ -9,7 +9,7 @@ Basic Knowledge
 * [Creating new Characters](../wiki/Base-Knowledge#creating-new-actors)<br>
 * [Character Sheet overview](../wiki/Character-sheet-overview)<br> - WIP
 * [Creating / Editing Items](../wiki/Base-Knowledge#creating-and-editing-items)<br> - Soon™
-* [Rolling the Dice](../wiki/Rolling-the-dice)<br> - Soon™
+* [Rolling the Dice](../wiki/Rolling-the-dice)<br> - WIP
 
 Advanced Knowledge
 * [Localization](../wiki/Localization)<br>
