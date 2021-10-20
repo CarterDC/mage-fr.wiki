@@ -19,4 +19,8 @@ In a 'standalone configuration' (without any compendium), theses items are creat
 
 ℹ At some point in the future (when weapons are finalized), new actors should come equipped with a default 'Hand to Hand' rollable item.
 
+## TOKENS
+* When creating a new Player Character (ie: not an NPC), the system will configure it's default token (prototype token) with some custom values, most notably, the Tokens will be linked to the actor. Also some other features like, display name and friendly disposition among other things.<br>
+* Theses settings can always be changed on an Actor basis afterwards, but are mainly meant to avoid classic beginner issue associated with a lack of knowledge about synthetic actors.<br>
+
 # CREATING AND EDITING ITEMS

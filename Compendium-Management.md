@@ -31,7 +31,7 @@ I understand that it's easier to create a new module of compendiums by just **co
 ```js
 //system specific : list of all base abilities compendiums
 const baseAbilitiesPacks = [...game.packs.entries()].reduce((acc, [key, value]) => {
-  return value.metadata.name.includes('base-abilities') ?
+  return ( value.metadata.entity === 'Item' && value.metadata.name.includes('base-abilities') ) ?
     [...acc, {id: key, name: value.metadata.label}] : acc;
 }, []);
 ```
