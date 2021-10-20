@@ -27,7 +27,7 @@ Results are still accurate, using the 20th edition rule `1D10 + Dext + Wits`, an
 ## DICE SO NICE INTEGRATION
 This system takes full advantage of DiceSoNice features, and since Success Die are a separate kind of dice (the extra success that are awarded when rolling a natural 10 while using a specialty for instance), you can even add special effects to them separately in the DiceSoNice settings. (I like the particles effects but that's a personal choice ^^).<br>
 Since they always roll a 10 (when using a specialty roll, not when `/r 4ds` obviously), you can add a special touch with this configuration : <br>
-
+[[/images/dsn_success_01.png|DiceSoNice Settings]]<br>
 
 ## CUSTOM XS MODIFIER
 Mage-Fr also brings a custom `xs` dice modifier that can be used in roll formulas. A bit like the 'xo' modifier in that it 'explodes' on a given score, it doesn't however roll another dice (at the risk of getting a 1 for instance), instead it adds a dice of the same type (that's d10 for us) with the highest possible value, so that it should be considered a success (at least with our WOD way of rolling dice).<br>
